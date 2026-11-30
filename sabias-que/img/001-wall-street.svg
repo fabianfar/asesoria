@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Ilustración de una fachada neoclásica con columnas, frontón y escalinata, como la de la Bolsa de Nueva York">
+  <rect width="800" height="450" fill="#1F4A3A"/>
+  <!-- edificios de fondo -->
+  <g fill="#2C5C49">
+    <rect x="20" y="120" width="110" height="330"/>
+    <rect x="140" y="70" width="70" height="380"/>
+    <rect x="600" y="90" width="80" height="360"/>
+    <rect x="690" y="140" width="95" height="310"/>
+  </g>
+  <g fill="#3B6B57">
+    <rect x="34" y="140" width="14" height="18"/><rect x="62" y="140" width="14" height="18"/><rect x="90" y="140" width="14" height="18"/>
+    <rect x="34" y="176" width="14" height="18"/><rect x="62" y="176" width="14" height="18"/><rect x="90" y="176" width="14" height="18"/>
+    <rect x="154" y="92" width="12" height="16"/><rect x="182" y="92" width="12" height="16"/>
+    <rect x="154" y="124" width="12" height="16"/><rect x="182" y="124" width="12" height="16"/>
+    <rect x="614" y="110" width="14" height="18"/><rect x="646" y="110" width="14" height="18"/>
+    <rect x="614" y="146" width="14" height="18"/><rect x="646" y="146" width="14" height="18"/>
+    <rect x="706" y="160" width="14" height="18"/><rect x="738" y="160" width="14" height="18"/>
+  </g>
+  <!-- frontón -->
+  <path d="M215 150 L400 78 L585 150 Z" fill="#F6F1E7"/>
+  <path d="M245 143 L400 92 L555 143 Z" fill="#E9DFC6"/>
+  <rect x="205" y="150" width="390" height="22" fill="#F6F1E7"/>
+  <rect x="215" y="172" width="370" height="10" fill="#D9C9A3"/>
+  <!-- columnas -->
+  <g fill="#D9C9A3">
+    <rect x="230" y="182" width="42" height="10"/><rect x="290" y="182" width="42" height="10"/><rect x="349" y="182" width="42" height="10"/><rect x="409" y="182" width="42" height="10"/><rect x="468" y="182" width="42" height="10"/><rect x="528" y="182" width="42" height="10"/>
+  </g>
+  <!-- interior oscuro entre columnas -->
+  <rect x="215" y="192" width="370" height="168" fill="#163729" opacity="0.55"/>
+  <g fill="#F6F1E7">
+    <rect x="236" y="192" width="30" height="168"/><rect x="296" y="192" width="30" height="168"/><rect x="355" y="192" width="30" height="168"/><rect x="415" y="192" width="30" height="168"/><rect x="474" y="192" width="30" height="168"/><rect x="534" y="192" width="30" height="168"/>
+  </g>
+  <!-- base y escalinata -->
+  <rect x="200" y="360" width="400" height="16" fill="#D9C9A3"/>
+  <rect x="185" y="376" width="430" height="14" fill="#F6F1E7"/>
+  <rect x="170" y="390" width="460" height="14" fill="#E9DFC6"/>
+  <rect x="0" y="404" width="800" height="46" fill="#163729"/>
+  <!-- bandera y línea de gráfico -->
+  <rect x="398" y="40" width="4" height="40" fill="#D9C9A3"/>
+  <path d="M402 42 h40 v22 h-40 z" fill="#A8492A"/>
+  <path d="M40 430 L160 418 L260 424 L360 410 L460 414 L560 398 L660 402 L760 384" fill="none" stroke="#C9962E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,31 @@
+{
+  "proxima": {
+    "titulo": "Charles Dow y Edward Jones, los periodistas detrás del índice más famoso",
+    "publicado": "2026-12-07"
+  },
+  "entradas": [
+    {
+      "id": "wall-street",
+      "numero": 1,
+      "titulo": "Wall Street",
+      "pais": "Estados Unidos",
+      "anio": 1792,
+      "epoca": "1792 · 1903",
+      "categoria": "Lugares",
+      "serie": "Wall Street y el Dow Jones",
+      "etiquetas": ["Bolsa de Nueva York", "NYSE", "Acuerdo de Buttonwood", "Nueva York", "historia"],
+      "resumen": [
+        "El nombre viene de un muro. En 1653, los colonos holandeses de Nueva Ámsterdam, la ciudad que después sería Nueva York, levantaron una empalizada para protegerse; fue demolida en 1699, pero la calle que corría a su lado quedó como Wall Street, «la calle del muro».",
+        "El 17 de mayo de 1792, veinticuatro corredores firmaron el Acuerdo de Buttonwood —según la tradición, bajo un sicómoro de esa calle— para fijar comisiones y comerciar acciones entre ellos. Así nació la Bolsa de Nueva York, que adoptó ese nombre en 1863 y desde 1865 funciona sobre Broad Street, a pasos de Wall Street.",
+        "Su famoso edificio de columnas de mármol, diseñado por George B. Post, se inauguró el 22 de abril de 1903. Hoy es la bolsa más grande del mundo, y «Wall Street» se usa como sinónimo de todo el mercado financiero de Estados Unidos."
+      ],
+      "enlaces": [
+        { "texto": "Bolsa de Nueva York en Wikipedia", "url": "https://es.wikipedia.org/wiki/Bolsa_de_Nueva_York" },
+        { "texto": "Wall Street en Wikipedia", "url": "https://es.wikipedia.org/wiki/Wall_Street" }
+      ],
+      "imagen": "img/001-wall-street.svg",
+      "imagen_alt": "Ilustración de una fachada neoclásica con columnas, frontón y escalinata, como la de la Bolsa de Nueva York.",
+      "publicado": "2026-11-30"
+    }
+  ]
+}
