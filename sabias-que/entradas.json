@@ -1,7 +1,7 @@
 {
   "proxima": {
-    "titulo": "Charles Dow y Edward Jones, los periodistas detrás del índice más famoso",
-    "publicado": "2026-12-07"
+    "titulo": "El índice Dow Jones: 12 empresas en 1896",
+    "publicado": "2026-12-08"
   },
   "entradas": [
     {
@@ -13,19 +13,71 @@
       "epoca": "1792 · 1903",
       "categoria": "Lugares",
       "serie": "Wall Street y el Dow Jones",
-      "etiquetas": ["Bolsa de Nueva York", "NYSE", "Acuerdo de Buttonwood", "Nueva York", "historia"],
+      "etiquetas": [
+        "Bolsa de Nueva York",
+        "NYSE",
+        "Acuerdo de Buttonwood",
+        "Nueva York",
+        "historia"
+      ],
       "resumen": [
         "El nombre viene de un muro. En 1653, los colonos holandeses de Nueva Ámsterdam, la ciudad que después sería Nueva York, levantaron una empalizada para protegerse; fue demolida en 1699, pero la calle que corría a su lado quedó como Wall Street, «la calle del muro».",
         "El 17 de mayo de 1792, veinticuatro corredores firmaron el Acuerdo de Buttonwood —según la tradición, bajo un sicómoro de esa calle— para fijar comisiones y comerciar acciones entre ellos. Así nació la Bolsa de Nueva York, que adoptó ese nombre en 1863 y desde 1865 funciona sobre Broad Street, a pasos de Wall Street.",
         "Su famoso edificio de columnas de mármol, diseñado por George B. Post, se inauguró el 22 de abril de 1903. Hoy es la bolsa más grande del mundo, y «Wall Street» se usa como sinónimo de todo el mercado financiero de Estados Unidos."
       ],
       "enlaces": [
-        { "texto": "Bolsa de Nueva York en Wikipedia", "url": "https://es.wikipedia.org/wiki/Bolsa_de_Nueva_York" },
-        { "texto": "Wall Street en Wikipedia", "url": "https://es.wikipedia.org/wiki/Wall_Street" }
+        {
+          "texto": "Bolsa de Nueva York en Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Bolsa_de_Nueva_York"
+        },
+        {
+          "texto": "Wall Street en Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Wall_Street"
+        }
       ],
       "imagen": "img/001-wall-street.svg",
       "imagen_alt": "Ilustración de una fachada neoclásica con columnas, frontón y escalinata, como la de la Bolsa de Nueva York.",
       "publicado": "2026-11-30"
+    },
+    {
+      "id": "charles-dow-y-edward-jones",
+      "numero": 2,
+      "titulo": "Charles Dow y Edward Jones",
+      "pais": "Estados Unidos",
+      "anio": 1882,
+      "epoca": "Dow (1851–1902) · Jones (1856–1920)",
+      "categoria": "Personas",
+      "serie": "Wall Street y el Dow Jones",
+      "etiquetas": [
+        "Dow Jones",
+        "Charles Dow",
+        "Edward Jones",
+        "Wall Street Journal",
+        "periodismo financiero",
+        "teoría de Dow"
+      ],
+      "resumen": [
+        "El «Dow Jones» no es una persona: son dos periodistas. Charles Henry Dow nació el 6 de noviembre de 1851 en Sterling, Connecticut, y murió el 4 de diciembre de 1902 en Brooklyn. Edward Davis Jones nació el 7 de octubre de 1856 en Worcester, Massachusetts, y murió el 16 de febrero de 1920 en Nueva York. Se conocieron como reporteros en un diario de Providence.",
+        "En noviembre de 1882, junto con Charles Bergstresser, fundaron en Nueva York la agencia Dow, Jones & Company, que repartía a mano boletines de noticias entre las casas financieras de Wall Street. En 1884 Dow publicó un primer promedio de precios de 11 acciones, casi todas de ferrocarriles, y el 8 de julio de 1889 salió el primer número de The Wall Street Journal, con Dow como editor.",
+        "Jones dejó la empresa en 1899. Las columnas que Dow escribió en el diario fueron la base de la «teoría de Dow», uno de los pilares del análisis técnico que se usa hasta hoy."
+      ],
+      "enlaces": [
+        {
+          "texto": "Charles Henry Dow en Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Charles_Dow"
+        },
+        {
+          "texto": "Dow Jones & Company en Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Dow_Jones_%26_Company"
+        },
+        {
+          "texto": "Edward Jones (en inglés)",
+          "url": "https://en.wikipedia.org/wiki/Edward_Jones_(statistician)"
+        }
+      ],
+      "imagen": "img/002-dow-y-jones.svg",
+      "imagen_alt": "Ilustración de un boletín de noticias financieras del siglo XIX sobre un escritorio, con una pluma, un sello con las iniciales D y J y un pequeño gráfico de precios.",
+      "publicado": "2026-12-01"
     }
   ]
 }

@@ -17,8 +17,8 @@ Campos: `id` (para el enlace #id), `numero`, `titulo`, `pais`, `anio` (ordena la
 ## Hoja de ruta (puede cambiar si surge una noticia importante)
 | N.º | Tema | Categoría |
 |---|---|---|
-| 1 | Wall Street (1792) | Lugares |
-| 2 | Charles Dow y Edward Jones | Personas |
+| 1 | Wall Street (1792) (publicado 30/11/2026) | Lugares |
+| 2 | Charles Dow y Edward Jones (publicado 01/12/2026) | Personas |
 | 3 | El índice Dow Jones (1896) | Índices |
 | 4 | La Bolsa de Comercio de Buenos Aires (1854) | Argentina |
 | 5 | El crac de 1929 y la Gran Depresión | Crisis |
