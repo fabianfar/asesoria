@@ -1,11 +1,11 @@
 {
  "version_script": "1.0.0",
- "ultima_corrida": "2026-12-02T13:05:45-03:00",
+ "ultima_corrida": "2026-12-02T13:25:20-03:00",
  "modo": "intradia",
  "rueda": "2026-12-01",
  "mercado_actualizado": "2026-12-02T08:05:20-03:00",
  "mensaje": "rueda en curso: no se publican precios intradiarios",
- "fuentes": {"rss":{"estado":"ok","detalle":"7 de 7 feeds","hora":"2026-12-02T13:05:45-03:00"},"dolarapi":{"estado":"ok","hora":"2026-12-02T13:05:45-03:00"},"riesgo_pais":{"estado":"ok","hora":"2026-12-02T13:05:45-03:00"},"data912":{"estado":"omitido","detalle":"rueda en curso: no se publican precios intradiarios","hora":"2026-12-02T13:05:45-03:00"},"cer":{"estado":"ok","hora":"2026-12-02T08:05:20-03:00"}},
+ "fuentes": {"rss":{"estado":"ok","detalle":"7 de 7 feeds","hora":"2026-12-02T13:25:20-03:00"},"dolarapi":{"estado":"ok","hora":"2026-12-02T13:25:20-03:00"},"riesgo_pais":{"estado":"ok","hora":"2026-12-02T13:25:20-03:00"},"data912":{"estado":"omitido","detalle":"rueda en curso: no se publican precios intradiarios","hora":"2026-12-02T13:25:20-03:00"},"cer":{"estado":"ok","hora":"2026-12-02T08:05:20-03:00"}},
  "huella": {"hash":"3f8822ac62dffd7e77c0567c802f37d1cb1d5282","tickers":21},
  "feriados_a_confirmar": ["2027-03-25"]
 }
