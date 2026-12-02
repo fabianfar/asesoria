@@ -86,6 +86,17 @@ section{padding:64px 0}
 .cta .botones{display:grid;gap:12px}
 .nota{font-size:14px;color:var(--gris)}
 
+.faq{display:grid;gap:12px}
+.faq details{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:0 22px}
+.faq summary{cursor:pointer;font-family:var(--serif);font-weight:700;color:var(--verde);font-size:19px;padding:18px 0;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--tierra);font-family:var(--sans);font-weight:600}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0 0 18px;color:#2E3733}
+.cartera{border-top:4px solid var(--verde)}
+.cartera.recomendada{border-top-color:var(--dorado)}
+.cartera .etq{display:inline-block;font-size:12px;font-weight:600;background:var(--algodon);color:var(--tierra);padding:3px 9px;border-radius:99px;margin-bottom:8px}
+.trayectoria{margin-top:10px;font-size:14px;color:var(--carbon)}
 footer{padding:8px 0 48px;color:var(--gris);font-size:14px}
 .aviso{border-top:1px solid #D6DAD5;padding-top:22px;display:grid;gap:8px}
 
@@ -122,7 +133,7 @@ footer{padding:8px 0 48px;color:var(--gris);font-size:14px}
         <p>Desde el 1 de diciembre de 2026, cada empleador privado destina una parte de sus contribuciones al <strong>Fondo de Asistencia Laboral</strong>, creado por la Ley de Modernización Laboral 27.802. Para eso necesita abrir una cuenta FAL e informar su ID FAL a ARCA. Te acompaño en todo el trámite.</p>
         <div class="acciones">
           <a class="btn btn-claro" href="https://www.ecovalores.com.ar/fal?referrer=G4TPS2" rel="noopener" target="_blank">Solicitar mi cuenta FAL</a>
-          <a class="btn btn-borde" href="#contacto">Prefiero que me ayudes</a>
+          <a class="btn btn-borde" href="https://wa.me/5493624225643?text=Hola%20Fabi%C3%A1n%2C%20quiero%20consultar%20por%20la%20cuenta%20FAL%20de%20mi%20empresa" rel="noopener" target="_blank">Consultame por WhatsApp</a>
         </div>
       </div>
       <div class="fecha-clave">
@@ -173,9 +184,9 @@ footer{padding:8px 0 48px;color:var(--gris);font-size:14px}
       <p>Eco Valores es un agente registrado ante la CNV (ALyC N.º 109), miembro de BYMA, A3 Mercados y MAV. En este esquema intervienen tres instituciones, ninguna de ellas un banco:</p>
     </div>
     <div class="grilla3" style="margin-bottom:24px">
-      <div class="tarjeta"><h3>Eco Valores</h3><p>Propone y ejecuta las inversiones del fondo.</p></div>
-      <div class="tarjeta"><h3>CFA, Compañía Fiduciaria Americana</h3><p>Fiduciario financiero registrado ante la CNV: aprueba, controla y supervisa.</p></div>
-      <div class="tarjeta"><h3>Caja de Valores</h3><p>Depositaria central: custodia los activos, bajo supervisión de la CNV.</p></div>
+      <div class="tarjeta"><h3>Eco Valores · ejecuta</h3><p>Abre la cuenta, te acompaña en el trámite y propone y ejecuta las inversiones del fideicomiso.</p><p class="trayectoria">21 años de trayectoria. ALyC N.º 109 y ACDI N.º 45 ante la CNV. Organizador y colocador de fideicomisos financieros como <b>Algodón I</b>.</p></div>
+      <div class="tarjeta"><h3>CFA · controla</h3><p>Compañía Fiduciaria Americana creó un fideicomiso dedicado a los clientes de Eco Valores y aprueba, controla y supervisa cada inversión.</p><p class="trayectoria">Fiduciario financiero N.º 10 ante la CNV. 29 años de actividad, más de 40 fideicomisos vigentes.</p></div>
+      <div class="tarjeta"><h3>Caja de Valores · custodia</h3><p>Guarda los activos del FAL separados del patrimonio de cada agente, bajo supervisión de la CNV.</p><p class="trayectoria">Depositaria central del mercado argentino desde 1974.</p></div>
     </div>
     <ul class="lista-ok">
       <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A8492A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Sin costo de apertura ni de mantenimiento.</b> El fondo cobra como máximo 1 % anual, IVA incluido.</span></li>
@@ -186,6 +197,37 @@ footer{padding:8px 0 48px;color:var(--gris);font-size:14px}
       <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A8492A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Trámite 100 % online</b>, con validación de identidad desde el celular.</span></li>
     </ul>
     <p class="nota" style="margin-top:14px">No incluidos en ese máximo: los gastos de compra y venta de inversiones, las tasas de la CNV y los gastos extraordinarios.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="titulo">
+      <p class="kicker">Qué cartera elegir</p>
+      <h2>El FAL invierte al ritmo de tu empresa</h2>
+      <p>Al abrir la cuenta elegís un horizonte. En todos los casos, al menos 10 % queda en activos de liquidez inmediata, como exige la norma.</p>
+    </div>
+    <div class="grilla3">
+      <div class="tarjeta cartera"><span class="etq">Corto plazo</span><h3>Si es probable que pagues una indemnización pronto</h3><p>O si tenés pocos empleados y una sola indemnización usaría todo el fondo.</p></div>
+      <div class="tarjeta cartera recomendada"><span class="etq">Mediano plazo</span><h3>Para la mayoría de las empresas</h3><p>Si no sabés cuál elegir, es la opción sugerida.</p></div>
+      <div class="tarjeta cartera"><span class="etq">Largo plazo</span><h3>Si tu personal es estable</h3><p>Y no prevés usar el fondo con frecuencia.</p></div>
+    </div>
+    <p class="nota" style="margin-top:14px">No hay garantía de rendimientos ni de preservación del capital.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="titulo">
+      <p class="kicker">Todos los meses</p>
+      <h2>Tu FAL, a la vista</h2>
+    </div>
+    <ul class="lista-ok">
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A8492A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Saldos, movimientos y rendimientos</b> de la cuenta en la plataforma de Eco Valores.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A8492A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Pagar una indemnización en tres pasos:</b> elegís al trabajador, cargás la desvinculación y firmás desde el celular. El fiduciario controla la solicitud y transfiere al CBU del trabajador.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A8492A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Resumen mensual para tu contador</b>, con el control del aporte de cada empresa contra su nómina.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A8492A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Atención de personas</b> que saben de FAL, de lunes a viernes. Y yo, como tu referente en el NEA.</span></li>
+    </ul>
   </div>
 </section>
 
@@ -204,6 +246,22 @@ footer{padding:8px 0 48px;color:var(--gris);font-size:14px}
   </div>
 </section>
 
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="titulo">
+      <p class="kicker">Preguntas frecuentes</p>
+      <h2>Lo que más me preguntan</h2>
+    </div>
+    <div class="faq">
+      <details><summary>¿Cuándo se puede usar la plata del FAL?</summary><p>Cuando la cuenta acumuló doce aportes mensuales seguidos, contados desde el primero que registra ARCA, y el trabajador tiene al menos doce meses registrado (Decreto 1228/2026). Es decir, alrededor de un año después del primer aporte.</p></details>
+      <details><summary>¿Es un costo nuevo para la empresa?</summary><p>No: el aporte se descuenta de las contribuciones patronales que ya pagás. Hay una excepción: la reducción no se aplica a las relaciones laborales alcanzadas por el Régimen de Incentivo a la Formalización Laboral mientras ese régimen siga vigente (Decreto 408/2026, art. 24). Revisalo con tu contador.</p></details>
+      <details><summary>¿Qué pasa si no abro la cuenta a tiempo?</summary><p>Si al pagar las contribuciones no informaste un ID FAL válido, ARCA retiene el aporte y, pasado un mes, la CNV le asigna a tu empresa un vehículo de oficio. Después lo podés cambiar en junio o diciembre, pero la primera elección ya no habrá sido tuya.</p></details>
+      <details><summary>Tengo varias empresas o soy contador, ¿cómo se hace?</summary><p>Cada empresa con CUIT propio necesita su cuenta FAL y su ID FAL validado en ARCA. El circuito es el mismo para todas: la solicitud se completa online, por la empresa o por quien la asesora, y junto con el ID FAL llega el paso a paso para informarlo en ARCA.</p></details>
+      <details><summary>¿Me puedo cambiar de administrador después?</summary><p>Sí. En junio o en diciembre podés pasarte a otro administrador, y con Eco Valores la salida no tiene costo.</p></details>
+    </div>
+  </div>
+</section>
+
 <section id="contacto" style="padding-top:0">
   <div class="wrap">
     <div class="cta">
@@ -216,6 +274,8 @@ footer{padding:8px 0 48px;color:var(--gris);font-size:14px}
         <a class="btn btn-claro" href="https://www.ecovalores.com.ar/fal?referrer=G4TPS2" rel="noopener" target="_blank">Solicitar mi cuenta FAL</a>
         <a class="btn btn-borde" href="https://id.ecovalores.com.ar/empresas/fal/requisitos?referrer=G4TPS2" rel="noopener" target="_blank">Qué necesita cada empresa</a>
         <a class="btn btn-borde" href="https://www.ecovalores.com.ar/fal-presentacion/?referrer=G4TPS2" rel="noopener" target="_blank">Ver la presentación completa</a>
+        <a class="btn btn-borde" href="carpeta-fal-eco-valores.pdf" download>Descargar la carpeta FAL (PDF)</a>
+        <a class="btn btn-borde" href="https://wa.me/5493624225643?text=Hola%20Fabi%C3%A1n%2C%20quiero%20consultar%20por%20la%20cuenta%20FAL%20de%20mi%20empresa" rel="noopener" target="_blank">WhatsApp +54 9 362 422-5643</a>
         <a class="btn btn-borde" href="mailto:contacto@fariasfinanzas.com.ar?subject=Consulta%20FAL">contacto@fariasfinanzas.com.ar</a>
       </div>
     </div>
