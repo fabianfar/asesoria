@@ -5,7 +5,7 @@
  "rueda_prev": "2026-12-02",
  "liquidacion": "2026-12-04",
  "snapshot_cronogramas": "2026-11-25",
- "indicadores": {"mep":{"valor":1657.1,"fuente":"Cálculo propio: AL30 / AL30D (data912/BYMA)","fecha":"2026-12-03"},"ccl":{"valor":1749.47,"fuente":"Cálculo propio: AL30 / AL30C (data912/BYMA)","fecha":"2026-12-03"},"oficial":{"compra":1595.0,"venta":1645.0,"fuente":"dolarapi.com","fecha":"2026-12-03T15:00:00-03:00"},"mayorista":{"compra":1609.0,"venta":1618.0,"fuente":"dolarapi.com","fecha":"2026-12-03T12:33:00-03:00"},"blue":{"compra":1645.0,"venta":1665.0,"fuente":"dolarapi.com","fecha":"2026-12-03T17:57:00-03:00"},"riesgo_pais":{"valor":969.0,"fuente":"argentinadatos.com","fecha":"2026-12-01"}},
+ "indicadores": {"mep":{"valor":1657.1,"fuente":"Cálculo propio: AL30 / AL30D (data912/BYMA)","fecha":"2026-12-03"},"ccl":{"valor":1749.47,"fuente":"Cálculo propio: AL30 / AL30C (data912/BYMA)","fecha":"2026-12-03"},"oficial":{"compra":1595.0,"venta":1645.0,"fuente":"dolarapi.com","fecha":"2026-12-03T15:00:00-03:00"},"mayorista":{"compra":1609.0,"venta":1618.0,"fuente":"dolarapi.com","fecha":"2026-12-03T12:33:00-03:00"},"blue":{"compra":1645.0,"venta":1665.0,"fuente":"dolarapi.com","fecha":"2026-12-03T17:57:00-03:00"},"riesgo_pais":{"valor":996.0,"fuente":"argentinadatos.com","fecha":"2026-12-02"}},
  "cer": {"fecha_snapshot":"2026-11-25","valor_snapshot":877.0321535949,"fecha_hoy":"2026-12-04","valor_hoy":882.77654256423,"factor":1.00655,"fuente":"BCRA (API Estadísticas Monetarias v4.0, variable 30)"},
  "stale": {"bonos":false,"letras":false,"cedears":false,"acciones":false},
  "bonos": [
