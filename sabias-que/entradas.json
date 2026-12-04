@@ -1,6 +1,6 @@
 {
   "proxima": {
-    "titulo": "El índice Dow Jones: 12 empresas en 1896",
+    "titulo": "Warren Buffett, el Oráculo de Omaha",
     "publicado": "2026-12-08"
   },
   "entradas": [
@@ -78,6 +78,46 @@
       "imagen": "img/002-dow-y-jones.svg",
       "imagen_alt": "Ilustración de un boletín de noticias financieras del siglo XIX sobre un escritorio, con una pluma, un sello con las iniciales D y J y un pequeño gráfico de precios.",
       "publicado": "2026-12-01"
+    },
+    {
+      "id": "indice-dow-jones",
+      "numero": 3,
+      "titulo": "El índice Dow Jones: 12 empresas en 1896",
+      "pais": "Estados Unidos",
+      "anio": 1896,
+      "epoca": "1896 · hoy",
+      "categoria": "Índices",
+      "serie": "Wall Street y el Dow Jones",
+      "etiquetas": [
+        "Dow Jones",
+        "DJIA",
+        "índices bursátiles",
+        "Charles Dow",
+        "Wall Street Journal",
+        "historia"
+      ],
+      "resumen": [
+        "El 26 de mayo de 1896, Charles Dow sumó los precios de 12 acciones industriales, dividió el total por 12 y publicó el resultado: 40,94 puntos. Así nació el Promedio Industrial Dow Jones, que pronto empezó a salir en The Wall Street Journal.",
+        "Las 12 originales eran empresas de aceite de algodón, azúcar, tabaco, cuero, caucho, gas, acero y electricidad, como American Cotton Oil, American Sugar, U.S. Rubber y General Electric. El índice pasó a 20 acciones en 1916 y a las 30 actuales en 1928. Hoy ya no se divide por la cantidad de empresas, sino por un divisor que se ajusta para que los splits y los cambios de integrantes no alteren la serie.",
+        "General Electric fue la que más tiempo estuvo: salió y volvió varias veces y dejó el índice por última vez en junio de 2018, reemplazada por Walgreens. Hoy lo administra S&P Dow Jones Indices, y en mayo de 2026 cumplió 130 años."
+      ],
+      "enlaces": [
+        {
+          "texto": "130 años del Dow, S&P Dow Jones Indices (PDF, en inglés)",
+          "url": "https://www.spglobal.com/spdji/en/documents/education/education-130-years-of-stewardship-the-evolution-of-the-dow.pdf"
+        },
+        {
+          "texto": "Comunicado por los 130 años del índice (en inglés)",
+          "url": "https://press.spglobal.com/2026-05-26-Dow-Jones-Industrial-Average-R-Celebrates-130-Years-as-Iconic-American-Benchmark"
+        },
+        {
+          "texto": "Las 12 empresas originales del Dow (en inglés)",
+          "url": "https://www.aol.com/finance/dow-jones-12-original-companies-202145931.html"
+        }
+      ],
+      "imagen": "img/003-dow-jones.svg",
+      "imagen_alt": "Ilustración de una pizarra antigua con doce casilleros de precios y una línea de gráfico ascendente que termina en el número 40,94.",
+      "publicado": "2026-12-04"
     }
   ]
 }
