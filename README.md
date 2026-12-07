@@ -8,6 +8,6 @@ Sitio de **Farías Finanzas**, asesoría financiera de Fabián Farías (Resisten
 - El sitio anterior (2023) quedó guardado en la rama `sitio-2023`.
 
 ## Pendiente
-- Agregar el número de WhatsApp (buscar `wa.me` en `index.html`).
+- ~~Agregar el número de WhatsApp~~ (hecho: +54 9 362 422-5643 en portada y FAL).
 - Reemplazar el isotipo de la sección "Quién soy" por una foto profesional.
 - Cuando salga la inscripción en el Registro de Idóneos de la CNV, actualizar la credencial con el número.
