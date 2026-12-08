@@ -22,7 +22,7 @@ Campos: `id` (para el enlace #id), `numero`, `titulo`, `pais`, `anio` (ordena la
 | 1 | Wall Street (1792) (publicado 30/11/2026) | Lugares |
 | 2 | Charles Dow y Edward Jones (publicado 01/12/2026) | Personas |
 | 3 | El índice Dow Jones (1896) (publicado 04/12/2026) | Índices |
-| 4 | Warren Buffett, el Oráculo de Omaha (biografía) (sale el martes 08/12/2026) | Personas |
+| 4 | Warren Buffett, el Oráculo de Omaha (biografía) (publicado 08/12/2026) | Personas |
 | 5 | Berkshire Hathaway, de textil a holding (sale el martes 15/12/2026) | Empresas |
 | 6 | La Bolsa de Comercio de Buenos Aires (1854) | Argentina |
 | 7 | El crac de 1929 y la Gran Depresión | Crisis |

@@ -1,7 +1,7 @@
 {
   "proxima": {
-    "titulo": "Warren Buffett, el Oráculo de Omaha",
-    "publicado": "2026-12-08"
+    "titulo": "Berkshire Hathaway, de textil a holding",
+    "publicado": "2026-12-15"
   },
   "entradas": [
     {
@@ -118,6 +118,50 @@
       "imagen": "img/003-dow-jones.svg",
       "imagen_alt": "Ilustración de una pizarra antigua con doce casilleros de precios y una línea de gráfico ascendente que termina en el número 40,94.",
       "publicado": "2026-12-04"
+    },
+    {
+      "id": "warren-buffett",
+      "numero": 4,
+      "titulo": "Warren Buffett, el Oráculo de Omaha",
+      "pais": "Estados Unidos",
+      "anio": 1930,
+      "epoca": "1930 – 2026",
+      "categoria": "Personas",
+      "serie": "Buffett y Berkshire Hathaway",
+      "etiquetas": [
+        "Warren Buffett",
+        "Berkshire Hathaway",
+        "inversión en valor",
+        "Benjamin Graham",
+        "Omaha",
+        "largo plazo"
+      ],
+      "resumen": [
+        "Warren Edward Buffett nació el 30 de agosto de 1930 en Omaha, Nebraska. Su padre, Howard, era corredor de bolsa y después fue diputado. A los 11 años compró sus primeras acciones —tres de Cities Service— y a los 19 leyó «El inversor inteligente», de Benjamin Graham. Fue a estudiar a la Universidad de Columbia porque allí enseñaba Graham, que se convirtió en su maestro.",
+        "En 1956 volvió a Omaha y armó una sociedad para invertir el dinero de familiares y amigos. En 1965 tomó el control de Berkshire Hathaway, una textil en decadencia, y la transformó en uno de los holdings más grandes del mundo. Su idea fue siempre la misma: comprar buenos negocios a precio razonable y mantenerlos por décadas. Por esa forma de pensar lo apodaron «el Oráculo de Omaha».",
+        "Dejó de ser CEO el 31 de diciembre de 2025, reemplazado por Greg Abel, y el 18 de septiembre de 2026 pasó la presidencia del directorio a su hijo Howard. En 2010 había lanzado, con Bill y Melinda Gates, el Giving Pledge, con el compromiso de donar el 99% de su fortuna. Murió el 1 de diciembre de 2026, a los 96 años."
+      ],
+      "enlaces": [
+        {
+          "texto": "Comunicado de Berkshire Hathaway, 1/12/2026 (PDF, en inglés)",
+          "url": "https://www.berkshirehathaway.com/dec0126.pdf"
+        },
+        {
+          "texto": "Obituario en TIME (en inglés)",
+          "url": "https://time.com/article/2026/12/02/warren-buffett-dies/"
+        },
+        {
+          "texto": "Deja la presidencia de Berkshire, AP (en inglés)",
+          "url": "https://www.opb.org/article/2026/09/18/warren-buffett-berkshire-hathaway/"
+        },
+        {
+          "texto": "Warren Buffett en Wikipedia (en inglés)",
+          "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
+        }
+      ],
+      "imagen": "img/004-warren-buffett.svg",
+      "imagen_alt": "Ilustración de un escritorio de lectura con una lámpara encendida, un libro abierto, una pila de informes anuales y un gráfico que crece durante décadas, con una casa sencilla de Omaha por la ventana.",
+      "publicado": "2026-12-08"
     }
   ]
 }
