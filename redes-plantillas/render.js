@@ -83,8 +83,14 @@ function sabiasPortada(p) {
 // ---------- Sabías que · lámina interior (1080x1350) ----------
 function sabiasLamina(p) {
   let cuerpo = '';
-  if (p.fechas) cuerpo += p.fechas.map(([a, t]) => `<div style="display:grid;grid-template-columns:150px 1fr;gap:28px;margin-top:34px;align-items:baseline">
-    <p class="serif" style="font-size:44px;font-weight:700;color:var(--dorado)">${esc(a)}</p><p style="font-size:33px;line-height:1.4">${fmt(t)}</p></div>`).join('');
+  // Línea de tiempo: la línea pasa por el centro de los puntos, entre el año y el texto (nunca encima del año).
+  if (p.fechas) cuerpo += p.fechas.map(([a, t], i, arr) => `<div style="display:grid;grid-template-columns:130px 40px 1fr;column-gap:20px;margin-top:34px;align-items:start">
+    <p class="serif" style="font-size:44px;font-weight:700;color:var(--dorado);line-height:1.1;text-align:right">${esc(a)}</p>
+    <div style="position:relative;align-self:stretch">
+      ${i < arr.length - 1 ? '<span style="position:absolute;left:18px;width:4px;top:24px;bottom:-58px;background:var(--arena)"></span>' : ''}
+      <span style="position:absolute;left:7px;top:11px;width:26px;height:26px;border-radius:50%;background:var(--verde);border:5px solid var(--papel);box-shadow:0 0 0 3px var(--verde)"></span>
+    </div>
+    <p style="font-size:33px;line-height:1.4">${fmt(t)}</p></div>`).join('');
   if (p.parrafos) cuerpo += p.parrafos.map((t) => `<p style="font-size:34px;line-height:1.45;margin-top:30px">${fmt(t)}</p>`).join('');
   if (p.puntos) cuerpo += p.puntos.map((t) => `<div style="display:flex;gap:22px;margin-top:30px"><span style="flex:none;width:18px;height:18px;border-radius:50%;background:var(--dorado);margin-top:14px"></span><p style="font-size:34px;line-height:1.4">${fmt(t)}</p></div>`).join('');
   if (p.destacado) cuerpo += `<div style="margin-top:44px;background:#fff;border-left:10px solid var(--dorado);padding:28px 34px;box-shadow:0 10px 26px rgba(28,35,33,.08)"><p class="serif" style="font-size:36px;font-style:italic;line-height:1.35;color:var(--verde)">${fmt(p.destacado)}</p></div>`;
@@ -110,7 +116,7 @@ function sabiasEstado(p) {
  <p class="serif" style="font-size:38px;font-style:italic;color:var(--tierra);margin-top:26px;line-height:1.3">${fmt(p.dato)}</p>
  ${(p.resumen || []).map((t) => `<p style="font-size:32px;line-height:1.45;margin-top:24px">${fmt(t)}</p>`).join('')}
 </div>
-<div style="position:absolute;left:96px;right:72px;bottom:170px">
+<div class="abajo" style="position:absolute;left:96px;right:72px;bottom:170px">
  <div style="display:flex;align-items:center;gap:18px">${logo(false).replace('<svg', '<svg style="width:60px;height:60px;flex:none"')}
   <p style="font-size:30px;font-weight:600;color:var(--verde);line-height:1.3">La historia completa en<br>fariasfinanzas.com.ar/sabias-que</p></div>
  <p class="aviso" style="margin-top:16px">Información general, no es recomendación de inversión.</p>
@@ -141,7 +147,7 @@ function numeros(p, vertical) {
  <p style="font-size:30px;color:var(--arena);margin-top:14px">${esc(p.periodo)}</p>
 </div>
 <div style="padding:${vertical ? '34px 60px 0' : '28px 60px 0'};display:grid;gap:16px">${p.tarjetas.map(tarjeta).join('')}${vertical ? dato : ''}</div>
-<div style="position:absolute;left:60px;right:60px;bottom:${vertical ? 150 : 40}px;text-align:center">
+<div class="abajo" style="position:absolute;left:60px;right:60px;bottom:${vertical ? 150 : 40}px;text-align:center">
  <p style="font-size:30px;font-weight:600;color:var(--verde)">Todos los datos en fariasfinanzas.com.ar/pizarra</p>
  <p class="aviso" style="margin-top:10px">Información general, no es recomendación de inversión.${p.nota ? ' ' + esc(p.nota) : ''}</p>
 </div></div>`;
@@ -180,10 +186,10 @@ const PLANTILLAS = {
       const H = L.getBoundingClientRect().height;
       let max = 0;
       for (const el of L.querySelectorAll('p,h1,h2,img')) {
-        if (el.closest('.pie') || el.closest('[style*="position:absolute"]')) continue;
+        if (el.closest('.pie, .abajo')) continue;
         max = Math.max(max, el.getBoundingClientRect().bottom);
       }
-      const pie = L.querySelector('.pie, [style*="position:absolute"][style*="bottom"]');
+      const pie = L.querySelector('.pie, .abajo');
       const limite = pie ? pie.getBoundingClientRect().top - 12 : H;
       return max > limite ? Math.round(max - limite) : 0;
     });
