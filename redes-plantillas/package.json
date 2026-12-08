@@ -1,0 +1,9 @@
+{
+  "name": "redes-plantillas",
+  "private": true,
+  "description": "Plantillas de imágenes para redes de Farías Finanzas",
+  "dependencies": {
+    "@fontsource/inter": "5.1.0",
+    "@fontsource/source-serif-4": "5.1.0"
+  }
+}

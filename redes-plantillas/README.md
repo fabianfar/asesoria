@@ -1,0 +1,22 @@
+# Plantillas de imágenes para redes
+
+Generan las piezas semanales con un mismo estilo: papel crema con renglones, lomo dorado e ilustración como foto pegada ("Archivo"), y placas de números verde y crema.
+
+## Uso
+```bash
+cd redes-plantillas && npm install && cd ..
+node redes-plantillas/render.js especificacion.json carpeta-de-salida
+```
+Requiere Playwright con Chromium (ya instalado en la nube de Claude). Si el texto no entra, el script avisa con `AVISO …` y sale con código 2: hay que acortar el texto o bajar `titulo_tam`.
+
+`especificacion.json` es una lista de piezas. Ejemplo completo: `ejemplos/ejemplo.json`. Usá `**texto**` para negrita y `|` en `titulo` para cortar la línea.
+
+| `tipo` | Tamaño | Uso | Campos |
+|---|---|---|---|
+| `sabias-portada` | 1080×1350 | 1.ª lámina del carrusel de IG/FB | `numero`, `categoria`, `ilustracion` (ruta al SVG), `leyenda` (lugar · años), `titulo`, `dato` (frase "…" con el dato curioso), `titulo_tam` opcional |
+| `sabias-lamina` | 1080×1350 | Láminas interiores | `etiqueta`, `titulo`, `pagina` ("2/5"), y uno o más de: `fechas` [[año, texto]], `parrafos`, `puntos`, `destacado`; `cierre: true` en la última (enlace + aviso) |
+| `sabias-estado` | 1080×1920 | Estado de WhatsApp del Sabías que | los de la portada + `resumen` (1 o 2 frases) |
+| `numeros-estado` | 1080×1920 | Estado de WhatsApp "La semana en 4 números" | `periodo`, `nota` (fecha del cierre), `tarjetas` [{`nombre`, `valor`, `variacion` (con signo + o -), `texto` (qué es, en una línea)}], `dato_util` |
+| `numeros-x` | 1080×1350 | Placa vertical para el hilo de X de los viernes | igual que `numeros-estado`, sin `dato_util`, con `texto` corto |
+
+Todas incluyen el aviso "Información general, no es recomendación de inversión" (en el carrusel, en la última lámina). Sin fotos de terceros, logos ajenos ni retratos de personas reales.
