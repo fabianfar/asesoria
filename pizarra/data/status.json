@@ -1,11 +1,11 @@
 {
  "version_script": "1.0.0",
- "ultima_corrida": "2026-12-08T03:44:42-03:00",
+ "ultima_corrida": "2026-12-08T20:41:42-03:00",
  "modo": "fuera_de_hora",
  "rueda": "2026-12-04",
  "mercado_actualizado": "2026-12-07T23:26:50-03:00",
- "mensaje": "sin cambios respecto de la corrida previa (misma rueda)",
- "fuentes": {"rss":{"estado":"ok","detalle":"7 de 7 feeds","hora":"2026-12-08T03:44:42-03:00"},"dolarapi":{"estado":"ok","hora":"2026-12-08T03:44:42-03:00"},"riesgo_pais":{"estado":"ok","hora":"2026-12-08T03:44:42-03:00"},"data912":{"estado":"ok","detalle":"5 de 5 endpoints","hora":"2026-12-08T03:44:42-03:00"},"cer":{"estado":"ok","hora":"2026-12-07T23:26:50-03:00"}},
+ "mensaje": "feed incompleto (solo 0% de las acciones con volumen)",
+ "fuentes": {"rss":{"estado":"ok","detalle":"7 de 7 feeds","hora":"2026-12-08T20:41:42-03:00"},"dolarapi":{"estado":"ok","hora":"2026-12-08T20:41:42-03:00"},"riesgo_pais":{"estado":"ok","hora":"2026-12-08T20:41:42-03:00"},"data912":{"estado":"ok","detalle":"5 de 5 endpoints","hora":"2026-12-08T20:41:42-03:00"},"cer":{"estado":"ok","hora":"2026-12-07T23:26:50-03:00"}},
  "huella": {"hash":"f82e04a486d4b8768cb23a126900bd0d5de59ebb","tickers":21},
  "feriados_a_confirmar": ["2027-03-25"]
 }
