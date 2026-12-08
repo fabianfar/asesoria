@@ -1,7 +1,11 @@
 {
- "asof": "2026-12-08T01:33:40-03:00",
+ "asof": "2026-12-08T03:44:42-03:00",
  "stale": false,
  "items": [
+  {"title":"Argentino oro: historia y solución para la economía argentina","link":"https://www.infobae.com/opinion/2026/12/08/argentino-oro-historia-y-solucion-para-la-economia-argentina/","source":"Infobae","published":"2026-12-08T02:49:41-03:00","region":"ar","topic":"general"},
+  {"title":"La inflación arrancó diciembre con variaciones mínimas: qué esperan las consultoras para el último mes del año","link":"https://www.infobae.com/economia/2026/12/08/la-inflacion-arranco-diciembre-con-variaciones-minimas-que-esperan-las-consultoras-para-el-ultimo-mes-del-ano/","source":"Infobae","published":"2026-12-08T02:40:43-03:00","region":"ar","topic":"general"},
+  {"title":"Se amplía la brecha de los ingresos en el país: qué provincias ganaron y cuáles perdieron en los últimos tres años","link":"https://www.infobae.com/economia/2026/12/08/se-amplia-la-brecha-de-los-ingresos-en-el-pais-que-provincias-ganaron-y-cuales-perdieron-en-los-ultimos-tres-anos/","source":"Infobae","published":"2026-12-08T02:40:25-03:00","region":"ar","topic":"dolar"},
+  {"title":"Un gigante de Wall Street dejó afuera a la Argentina de los países para invertir y el mercado apuesta a una recompra de deuda","link":"https://www.infobae.com/economia/2026/12/08/un-gigante-de-wall-street-dejo-afuera-a-la-argentina-de-los-paises-para-invertir-y-el-mercado-apuesta-a-una-recompra-de-deuda/","source":"Infobae","published":"2026-12-08T02:37:12-03:00","region":"us","topic":"wall-street"},
   {"title":"Dólar blue hoy: a cuánto opera este martes 8 de diciembre","link":"https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-martes-8-diciembre-n6353519","source":"Ámbito","published":"2026-12-08T00:05:04-03:00","region":"ar","topic":"dolar"},
   {"title":"Tasas: los inversores también están atentos a lo que haga Suiza","link":"https://www.ambito.com/economia/tasas-los-inversores-tambien-estan-atentos-lo-que-haga-suiza-n6353500","source":"Ámbito","published":"2026-12-08T00:00:00-03:00","region":"ar","topic":"bcra"},
   {"title":"Milei sumará u$s15.000 millones a su \"bazuka de dólares\" rumbo a las elecciones","link":"https://www.iprofesional.com/economia/471350-milei-sumara-15000-millones-a-su-bazuka-de-dolares-rumbo-a-las-elecciones","source":"iProfesional","published":"2026-12-07T20:40:00-03:00","region":"ar","topic":"gob-ar"},
@@ -17,19 +21,15 @@
   {"title":"Cuánto ganás invirtiendo $2 millones en un plazo fijo Banco Provincia con nueva tasa","link":"https://www.iprofesional.com/finanzas/471331-cuanto-ganas-invirtiendo-2-millones-de-pesos-en-un-plazo-fijo-banco-provincia","source":"iProfesional","published":"2026-12-07T17:36:00-03:00","region":"ar","topic":"bcra"},
   {"title":"Plazo fijo, UVA o dólar: qué inversión puede ganar en los próximos seis meses","link":"https://www.iprofesional.com/finanzas/471308-plazo-fijo-uva-o-dolar-que-inversion-puede-ganar-en-los-proximos-seis-meses","source":"iProfesional","published":"2026-12-07T17:20:00-03:00","region":"ar","topic":"dolar"},
   {"title":"La UIA pide no romper con Brasil mientras las Pymes temen perder su principal mercado","link":"https://www.iprofesional.com/comex/471332-empresas-argentinas-temen-perder-su-principal-mercado-de-exportacion","source":"iProfesional","published":"2026-12-07T17:18:00-03:00","region":"global","topic":"general"},
-  {"title":"Milei encabezará un acto en el BCRA para celebrar la reforma de su Carta Orgánica","link":"https://www.iprofesional.com/economia/471333-milei-encabezara-un-acto-en-el-bcra-para-celebrar-la-reforma-de-su-carta-organica","source":"iProfesional","published":"2026-12-07T17:18:00-03:00","region":"ar","topic":"bcra"},
-  {"title":"Mercado Libre prohíbe a ChatGPT, Claude y Perplexity entrar a su sitio para comprar por los usuarios","link":"https://www.lanacion.com.ar/economia/IA/mercado-libre-prohibe-a-chatgpt-claude-y-perplexity-entrar-a-su-sitio-para-comprar-por-los-usuarios-nid07122026/","source":"La Nación","published":"2026-12-07T16:42:40-03:00","region":"ar","topic":"general"},
-  {"title":"Milei encabezará un acto en el Banco Central para celebrar la aprobación de la nueva Carta Orgánica de la entidad","link":"https://www.infobae.com/economia/2026/12/07/milei-encabezara-un-acto-en-el-banco-central-para-celebrar-la-aprobacion-de-la-nueva-carta-organica-de-la-entidad/","source":"Infobae","published":"2026-12-07T16:13:39-03:00","region":"ar","topic":"bcra"},
-  {"title":"Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este lunes 7 de diciembre, minuto a minuto","link":"https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid07122026/","source":"La Nación","published":"2026-12-07T16:00:00-03:00","region":"ar","topic":"dolar"},
-  {"title":"Las exportaciones argentinas a Brasil cayeron en noviembre tras ocho meses, golpeadas por el freno automotor y el avance chino","link":"https://www.lanacion.com.ar/economia/las-exportaciones-argentinas-a-brasil-cayeron-en-noviembre-tras-ocho-meses-golpeadas-por-el-freno-nid07122026/","source":"La Nación","published":"2026-12-07T12:46:18-03:00","region":"global","topic":"general"}
+  {"title":"Milei encabezará un acto en el BCRA para celebrar la reforma de su Carta Orgánica","link":"https://www.iprofesional.com/economia/471333-milei-encabezara-un-acto-en-el-bcra-para-celebrar-la-reforma-de-su-carta-organica","source":"iProfesional","published":"2026-12-07T17:18:00-03:00","region":"ar","topic":"bcra"}
  ],
  "feeds": [
-  {"nombre":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/category/economia/","ok":true,"items":100,"relevantes":14},
-  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/finanzas.xml","ok":true,"items":97,"relevantes":16},
+  {"nombre":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/category/economia/","ok":true,"items":100,"relevantes":18},
+  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/finanzas.xml","ok":true,"items":97,"relevantes":14},
   {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/economia.xml","ok":true,"items":20,"relevantes":7},
   {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":34,"relevantes":5},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/finanzas","ok":true,"items":20,"relevantes":12},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/economia","ok":true,"items":22,"relevantes":10},
-  {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":70,"relevantes":12}
+  {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":71,"relevantes":12}
  ]
 }
