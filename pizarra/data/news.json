@@ -1,15 +1,15 @@
 {
- "asof": "2026-12-08T20:41:42-03:00",
+ "asof": "2026-12-08T22:24:44-03:00",
  "stale": false,
  "items": [
+  {"title":"Cae el riesgo país y perfora la barrera de los 900 puntos tras los dichos de Milei sobre una posible recompra de bonos soberanos","link":"https://www.infobae.com/economia/2026/12/08/retrocede-el-riesgo-pais-pero-caen-las-acciones-argentinas-que-se-operan-en-nueva-york/","source":"Infobae","published":"2026-12-08T21:16:10-03:00","region":"ar","topic":"riesgo-pais"},
+  {"title":"Qué es una recompra de deuda, cuántos dólares necesitaría y cómo es que puede bajar al riesgo país","link":"https://www.infobae.com/economia/2026/12/08/que-es-una-recompra-de-deuda-cuantos-dolares-necesitaria-y-como-es-que-puede-bajar-al-riesgo-pais/","source":"Infobae","published":"2026-12-08T20:47:11-03:00","region":"ar","topic":"riesgo-pais"},
   {"title":"Logística y competitividad: clara advertencia de la Bolsa de Cereales sobre el costo de llegar al puerto","link":"https://www.cronista.com/transport-cargo/logistica-y-competitividad-clara-advertencia-de-la-bolsa-de-cereales-sobre-el-costo-de-llegar-al-puerto/","source":"El Cronista","published":"2026-12-08T20:30:41-03:00","region":"ar","topic":"general"},
   {"title":"Señales para calmar al mercado: el techo oral que le puso Javier Milei al riesgo país","link":"https://www.cronista.com/columnistas/senales-para-calmar-al-mercado-el-techo-oral-que-le-puso-javier-milei-al-riesgo-pais/","source":"El Cronista","published":"2026-12-08T20:26:23-03:00","region":"ar","topic":"riesgo-pais"},
-  {"title":"Cae el riesgo país y perfora la barrera de los 900 puntos tras los dichos de Milei sobre una posible recompra de bonos soberanos","link":"https://www.infobae.com/economia/2026/12/08/retrocede-el-riesgo-pais-pero-caen-las-acciones-argentinas-que-se-operan-en-nueva-york/","source":"Infobae","published":"2026-12-08T20:07:40-03:00","region":"ar","topic":"riesgo-pais"},
   {"title":"Sube la pobreza y cuesta bajar el riesgo país","link":"https://www.cronista.com/columnistas/sube-la-pobreza-y-cuesta-bajar-el-riesgo-pais/","source":"El Cronista","published":"2026-12-08T19:03:16-03:00","region":"ar","topic":"riesgo-pais"},
   {"title":"Criptomonedas: Bitcoin cae, pero las altcoins mejoran su desempeño y trepan hasta 3,4%","link":"https://www.ambito.com/finanzas/criptomonedas-bitcoin-cae-y-las-altcoins-registran-perdidas-4-n6353675","source":"Ámbito","published":"2026-12-08T19:00:00-03:00","region":"global","topic":"general"},
   {"title":"Dólar blue hoy: a cuánto cerró este martes 8 de diciembre","link":"https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-martes-8-diciembre-n6353731","source":"Ámbito","published":"2026-12-08T18:59:46-03:00","region":"ar","topic":"dolar"},
   {"title":"Wall Street cerró en verde ante el rebote de las tecnológicas y con la reunión de la Fed en la mira","link":"https://www.ambito.com/finanzas/wall-street-rebota-la-mano-nvidia-y-las-tecnologicas-la-mira-puesta-la-fed-n6353608","source":"Ámbito","published":"2026-12-08T18:52:00-03:00","region":"us","topic":"fed"},
-  {"title":"Qué es una recompra de deuda, cuántos dólares necesitaría y cómo es que puede bajar al riesgo país","link":"https://www.infobae.com/economia/2026/12/08/que-es-una-recompra-de-deuda-cuantos-dolares-necesitaria-y-como-es-que-puede-bajar-al-riesgo-pais/","source":"Infobae","published":"2026-12-08T18:40:39-03:00","region":"ar","topic":"riesgo-pais"},
   {"title":"El riesgo país cayó con fuerza por debajo de los 900 puntos y los ADRs avanzaron sobre el final de la rueda","link":"https://www.ambito.com/finanzas/los-adrs-extienden-las-perdidas-pero-el-riesgo-pais-se-mantiene-debajo-los-1000-puntos-n6353645","source":"Ámbito","published":"2026-12-08T18:33:00-03:00","region":"ar","topic":"riesgo-pais"},
   {"title":"El Banco Central hace equilibrio para tratar de evitar presiones sobre las tasas","link":"https://www.lanacion.com.ar/economia/el-banco-central-hace-equilibrio-para-tratar-de-evitar-presiones-sobre-las-tasas-en-medio-del-nid08122026/","source":"La Nación","published":"2026-12-08T17:48:03-03:00","region":"ar","topic":"bcra"},
   {"title":"El cepo vuelve a escena y reabre una discusión clave sobre la forma de comprar dólares","link":"https://www.iprofesional.com/economia/471426-el-cepo-vuelve-a-escena-y-reabre-una-discusion-clave-sobre-los-dolares","source":"iProfesional","published":"2026-12-08T17:25:00-03:00","region":"ar","topic":"dolar"},
@@ -24,10 +24,10 @@
   {"title":"Javier Milei anticipó una posible recompra de bonos: \"Desaparecería el riesgo país\"","link":"https://www.ambito.com/economia/javier-milei-anticipo-una-posible-recompra-bonos-desapareceria-el-riesgo-pais-n6353664","source":"Ámbito","published":"2026-12-08T13:20:00-03:00","region":"ar","topic":"riesgo-pais"}
  ],
  "feeds": [
-  {"nombre":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/category/economia/","ok":true,"items":100,"relevantes":23},
-  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/finanzas.xml","ok":true,"items":99,"relevantes":18},
+  {"nombre":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/category/economia/","ok":true,"items":100,"relevantes":20},
+  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/finanzas.xml","ok":true,"items":20,"relevantes":18},
   {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/economia.xml","ok":true,"items":20,"relevantes":4},
-  {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":46,"relevantes":7},
+  {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":48,"relevantes":7},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/finanzas","ok":true,"items":19,"relevantes":14},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/economia","ok":true,"items":22,"relevantes":12},
   {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":96,"relevantes":17}
