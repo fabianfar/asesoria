@@ -1,7 +1,8 @@
 {
- "asof": "2026-12-08T22:24:44-03:00",
+ "asof": "2026-12-09T01:45:41-03:00",
  "stale": false,
  "items": [
+  {"title":"Diálogos de Wall Street: la Fed va por otra suba de tasas pese al temblor de la IA","link":"https://www.ambito.com/finanzas/dialogos-wall-street-la-fed-va-otra-suba-tasas-pese-al-temblor-la-ia-n6353821","source":"Ámbito","published":"2026-12-09T00:00:00-03:00","region":"us","topic":"fed"},
   {"title":"Cae el riesgo país y perfora la barrera de los 900 puntos tras los dichos de Milei sobre una posible recompra de bonos soberanos","link":"https://www.infobae.com/economia/2026/12/08/retrocede-el-riesgo-pais-pero-caen-las-acciones-argentinas-que-se-operan-en-nueva-york/","source":"Infobae","published":"2026-12-08T21:16:10-03:00","region":"ar","topic":"riesgo-pais"},
   {"title":"Qué es una recompra de deuda, cuántos dólares necesitaría y cómo es que puede bajar al riesgo país","link":"https://www.infobae.com/economia/2026/12/08/que-es-una-recompra-de-deuda-cuantos-dolares-necesitaria-y-como-es-que-puede-bajar-al-riesgo-pais/","source":"Infobae","published":"2026-12-08T20:47:11-03:00","region":"ar","topic":"riesgo-pais"},
   {"title":"Logística y competitividad: clara advertencia de la Bolsa de Cereales sobre el costo de llegar al puerto","link":"https://www.cronista.com/transport-cargo/logistica-y-competitividad-clara-advertencia-de-la-bolsa-de-cereales-sobre-el-costo-de-llegar-al-puerto/","source":"El Cronista","published":"2026-12-08T20:30:41-03:00","region":"ar","topic":"general"},
@@ -20,16 +21,15 @@
   {"title":"Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 8 de diciembre, minuto a minuto","link":"https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid08122026/","source":"La Nación","published":"2026-12-08T16:20:00-03:00","region":"ar","topic":"dolar"},
   {"title":"Era la “reina cripto”, desapareció con el dinero de miles de personas, y hoy es una de las 10 más buscadas por el FBI","link":"https://www.lanacion.com.ar/tecnologia/era-la-reina-cripto-desaparecio-con-el-dinero-de-miles-de-personas-y-hoy-es-una-de-las-10-mas-nid08122026/","source":"La Nación","published":"2026-12-08T15:10:51-03:00","region":"ar","topic":"general"},
   {"title":"Caputo vende bonos para topear al dólar y parte de la City advierte que puede salir mal","link":"https://www.iprofesional.com/economia/470869-la-city-alerta-que-la-estrategia-de-topear-al-dolar-puede-salir-mal","source":"iProfesional","published":"2026-12-08T15:00:00-03:00","region":"ar","topic":"dolar"},
-  {"title":"Milei abrió la puerta a una recompra de deuda: la jugada que analiza para bajar el riesgo país","link":"https://www.cronista.com/economia-politica/milei-abrio-la-puerta-a-una-recompra-de-deuda-la-jugada-para-bajar-el-riesgo-pais/","source":"El Cronista","published":"2026-12-08T14:12:57-03:00","region":"ar","topic":"riesgo-pais"},
-  {"title":"Javier Milei anticipó una posible recompra de bonos: \"Desaparecería el riesgo país\"","link":"https://www.ambito.com/economia/javier-milei-anticipo-una-posible-recompra-bonos-desapareceria-el-riesgo-pais-n6353664","source":"Ámbito","published":"2026-12-08T13:20:00-03:00","region":"ar","topic":"riesgo-pais"}
+  {"title":"Milei abrió la puerta a una recompra de deuda: la jugada que analiza para bajar el riesgo país","link":"https://www.cronista.com/economia-politica/milei-abrio-la-puerta-a-una-recompra-de-deuda-la-jugada-para-bajar-el-riesgo-pais/","source":"El Cronista","published":"2026-12-08T14:12:57-03:00","region":"ar","topic":"riesgo-pais"}
  ],
  "feeds": [
-  {"nombre":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/category/economia/","ok":true,"items":100,"relevantes":20},
-  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/finanzas.xml","ok":true,"items":20,"relevantes":18},
-  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/economia.xml","ok":true,"items":20,"relevantes":4},
+  {"nombre":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/category/economia/","ok":true,"items":100,"relevantes":16},
+  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/finanzas.xml","ok":true,"items":20,"relevantes":17},
+  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/economia.xml","ok":true,"items":20,"relevantes":2},
   {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":48,"relevantes":7},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/finanzas","ok":true,"items":19,"relevantes":14},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/economia","ok":true,"items":22,"relevantes":12},
-  {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":96,"relevantes":17}
+  {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":96,"relevantes":15}
  ]
 }
