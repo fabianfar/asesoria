@@ -1,7 +1,8 @@
 {
- "asof": "2026-12-10T05:49:20-03:00",
+ "asof": "2026-12-10T06:02:02-03:00",
  "stale": false,
  "items": [
+  {"title":"El próximo gran negocio de YPF: la apuesta de Marín para capitalizar el boom de los data centers en Argentina","link":"https://www.cronista.com/economia-politica/el-proximo-gran-negocio-de-ypf-la-apuesta-de-marin-para-capitalizar-el-boom-de-los-data-centers-en-argentina/","source":"El Cronista","published":"2026-12-10T06:00:00-03:00","region":"ar","topic":"general"},
   {"title":"Dólar más fuerte y crédito más caro: las consecuencias de la decisión de la Fed para la Argentina","link":"https://www.lanacion.com.ar/economia/dolar-mas-fuerte-y-credito-mas-caro-las-consecuencias-de-la-decision-de-la-fed-para-la-argentina-nid09122026/","source":"La Nación","published":"2026-12-10T03:22:25-03:00","region":"ar","topic":"fed"},
   {"title":"El cartel que bajó Milei: el nuevo mandato único del BCRA, el candado a la emisión y un mensaje en clave electoral","link":"https://www.infobae.com/economia/2026/12/10/el-cartel-que-bajo-milei-el-nuevo-mandato-unico-del-bcra-el-candado-a-la-emision-y-un-mensaje-en-clave-electoral/","source":"Infobae","published":"2026-12-10T02:47:42-03:00","region":"ar","topic":"bcra"},
   {"title":"El Gobierno enfrenta la última licitación de deuda del año por más de $14 billones: qué le ofrece al mercado","link":"https://www.infobae.com/economia/2026/12/10/el-gobierno-enfrenta-la-ultima-licitacion-de-deuda-del-ano-por-mas-de-14-billones-que-le-ofrece-al-mercado/","source":"Infobae","published":"2026-12-10T02:47:03-03:00","region":"ar","topic":"bcra"},
@@ -20,14 +21,13 @@
   {"title":"“En dosis”: cómo planea el Gobierno activar el swap con China si no consigue USD 5.000 millones en el mercado local","link":"https://www.infobae.com/economia/2026/12/09/en-dosis-como-planea-el-gobierno-activar-el-swap-con-china-si-no-consigue-usd-5000-millones-en-el-mercado-local/","source":"Infobae","published":"2026-12-09T19:49:07-03:00","region":"global","topic":"gob-ar"},
   {"title":"Banco que mide el riesgo país dejó a Argentina fuera de sus mercados preferidos para 2027","link":"https://www.iprofesional.com/finanzas/471581-banco-que-mide-el-riesgo-pais-dejo-a-argentina-fuera-de-sus-mercados-preferidos-para-2027","source":"iProfesional","published":"2026-12-09T19:42:00-03:00","region":"ar","topic":"riesgo-pais"},
   {"title":"Cuántos dólares necesitaría el Gobierno para recomprar los bonos, según Gurú de la City","link":"https://www.iprofesional.com/economia/471580-cuantos-dolares-necesitaria-el-gobierno-para-recomprar-los-bonos-segun-guru-de-la-city","source":"iProfesional","published":"2026-12-09T19:40:00-03:00","region":"ar","topic":"bcra"},
-  {"title":"El riesgo país retomó la senda alcista y volvió a perforar el techo de los 900 puntos","link":"https://www.iprofesional.com/finanzas/471515-el-riesgo-pais-retomo-la-senda-alcista-y-volvio-a-perforar-el-techo-de-los-900-puntos","source":"iProfesional","published":"2026-12-09T19:30:00-03:00","region":"ar","topic":"riesgo-pais"},
-  {"title":"Qué decía el cartel que Milei retiró del Banco Central y qué frase lo reemplazará","link":"https://www.cronista.com/economia-politica/que-decia-el-cartel-que-milei-retiro-del-banco-central-y-que-frase-lo-reemplazara/","source":"El Cronista","published":"2026-12-09T19:29:28-03:00","region":"ar","topic":"bcra"}
+  {"title":"El riesgo país retomó la senda alcista y volvió a perforar el techo de los 900 puntos","link":"https://www.iprofesional.com/finanzas/471515-el-riesgo-pais-retomo-la-senda-alcista-y-volvio-a-perforar-el-techo-de-los-900-puntos","source":"iProfesional","published":"2026-12-09T19:30:00-03:00","region":"ar","topic":"riesgo-pais"}
  ],
  "feeds": [
   {"nombre":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/category/economia/","ok":true,"items":100,"relevantes":26},
   {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/finanzas.xml","ok":true,"items":20,"relevantes":17},
   {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/economia.xml","ok":true,"items":99,"relevantes":9},
-  {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":93,"relevantes":14},
+  {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":96,"relevantes":15},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/finanzas","ok":true,"items":22,"relevantes":20},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/economia","ok":true,"items":22,"relevantes":12},
   {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":95,"relevantes":12}
