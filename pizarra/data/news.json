@@ -1,8 +1,9 @@
 {
- "asof": "2026-12-12T03:00:28-03:00",
+ "asof": "2026-12-12T04:48:42-03:00",
  "stale": false,
  "items": [
-  {"title":"Dólar blue hoy: a cuánto opera este sábado 12 de diciembre","link":"https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-sabado-12-diciembre-n6355120","source":"Ámbito","published":"2026-12-12T02:33:00-03:00","region":"ar","topic":"dolar"},
+  {"title":"Dólar blue hoy: a cuánto opera este sábado 12 de diciembre","link":"https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-sabado-12-diciembre-n6355120","source":"Ámbito","published":"2026-12-12T04:34:00-03:00","region":"ar","topic":"dolar"},
+  {"title":"Las tasas de la polémica. Nueve claves sobre los caminos rurales de la provincia de Buenos Aires","link":"https://www.lanacion.com.ar/economia/campo/las-tasas-de-la-polemica-nueve-claves-sobre-los-caminos-de-la-provincia-de-buenos-aires-nid12122026/","source":"La Nación","published":"2026-12-12T03:00:00-03:00","region":"ar","topic":"bcra"},
   {"title":"Recompra de bonos: por qué el anuncio a medias del Gobierno puede ser un arma de doble filo, según los analistas","link":"https://www.infobae.com/economia/2026/12/12/recompra-de-bonos-por-que-el-anuncio-a-medias-del-gobierno-puede-ser-un-arma-de-doble-filo-segun-los-analistas/","source":"Infobae","published":"2026-12-12T02:18:35-03:00","region":"ar","topic":"bcra"},
   {"title":"Semana financiera: el riesgo país se consolidó por encima de los 900 puntos y el dólar alcanzó un nuevo máximo","link":"https://www.infobae.com/economia/2026/12/12/semana-financiera-el-riesgo-pais-se-consolido-por-encima-de-los-900-puntos-y-el-dolar-alcanzo-un-nuevo-maximo/","source":"Infobae","published":"2026-12-12T02:16:26-03:00","region":"ar","topic":"riesgo-pais"},
   {"title":"La experiencia de 2019 y el riesgo cambiario para el año próximo","link":"https://www.infobae.com/opinion/2026/12/12/la-experiencia-de-2019-y-el-riesgo-cambiario-para-el-ano-proximo/","source":"Infobae","published":"2026-12-12T02:15:26-03:00","region":"ar","topic":"dolar"},
@@ -20,16 +21,15 @@
   {"title":"Daniel Pinto deja JPMorgan con un bono de u$s115 millones tras tensiones con Jamie Dimon","link":"https://www.iprofesional.com/negocios/471879-daniel-pinto-deja-jpmorgan-con-bono-de-115-millones-de-dolares-tras-tensiones-con-jamie-dimon","source":"iProfesional","published":"2026-12-11T18:31:00-03:00","region":"ar","topic":"bcra"},
   {"title":"Acciones de Metrogas se dispararon 15% y la City revela si es buen momento para invertir","link":"https://www.iprofesional.com/finanzas/471871-acciones-de-metrogas-se-dispararon-15-y-la-city-revela-si-es-buen-momento-para-invertir","source":"iProfesional","published":"2026-12-11T18:25:00-03:00","region":"ar","topic":"merval"},
   {"title":"El Banco Central no compró reservas en siete de las últimas 13 ruedas","link":"https://www.lanacion.com.ar/economia/el-banco-central-no-compro-reservas-en-7-de-las-ultimas-13-ruedas-nid11122026/","source":"La Nación","published":"2026-12-11T18:16:31-03:00","region":"ar","topic":"bcra"},
-  {"title":"Caputo no pudo renovar toda la deuda e inyectó $1,29 billones en un mercado sin liquidez","link":"https://www.iprofesional.com/finanzas/471878-caputo-no-pudo-renovar-toda-la-deuda-en-la-ultima-licitacion-del-ano","source":"iProfesional","published":"2026-12-11T18:14:00-03:00","region":"ar","topic":"bcra"},
-  {"title":"Argentina llegó al millón de barriles diarios de petróleo y la industria ya proyecta duplicarlo","link":"https://www.cronista.com/economia-politica/argentina-se-encamina-al-millon-de-barriles-diarios-y-la-industria-ya-proyecta-duplicarlo/","source":"El Cronista","published":"2026-12-11T17:32:05-03:00","region":"ar","topic":"petroleo"}
+  {"title":"Caputo no pudo renovar toda la deuda e inyectó $1,29 billones en un mercado sin liquidez","link":"https://www.iprofesional.com/finanzas/471878-caputo-no-pudo-renovar-toda-la-deuda-en-la-ultima-licitacion-del-ano","source":"iProfesional","published":"2026-12-11T18:14:00-03:00","region":"ar","topic":"bcra"}
  ],
  "feeds": [
-  {"nombre":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/category/economia/","ok":true,"items":100,"relevantes":16},
-  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/finanzas.xml","ok":true,"items":98,"relevantes":29},
+  {"nombre":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/category/economia/","ok":true,"items":100,"relevantes":15},
+  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/finanzas.xml","ok":true,"items":97,"relevantes":25},
   {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/economia.xml","ok":true,"items":20,"relevantes":10},
-  {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":100,"relevantes":11},
+  {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":100,"relevantes":10},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/finanzas","ok":true,"items":20,"relevantes":15},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/economia","ok":true,"items":22,"relevantes":10},
-  {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":98,"relevantes":13}
+  {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":98,"relevantes":12}
  ]
 }
