@@ -23,8 +23,8 @@ Campos: `id` (para el enlace #id), `numero`, `titulo`, `pais`, `anio` (ordena la
 | 2 | Charles Dow y Edward Jones (publicado 01/12/2026) | Personas |
 | 3 | El índice Dow Jones (1896) (publicado 04/12/2026) | Índices |
 | 4 | Warren Buffett, el Oráculo de Omaha (biografía) (publicado 08/12/2026) | Personas |
-| 5 | Berkshire Hathaway, de textil a holding (sale el martes 15/12/2026) | Empresas |
-| 6 | La Bolsa de Comercio de Buenos Aires (1854) | Argentina |
+| 5 | Berkshire Hathaway, de textil a holding (publicado 15/12/2026) | Empresas |
+| 6 | La Bolsa de Comercio de Buenos Aires (1854) (sale el martes 22/12/2026) | Argentina |
 | 7 | El crac de 1929 y la Gran Depresión | Crisis |
 | 8 | Franklin D. Roosevelt y la creación de la SEC (1934) | Personas |
 | 9 | Benjamin Graham, el padre de la inversión en valor | Personas |
