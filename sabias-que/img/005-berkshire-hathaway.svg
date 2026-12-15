@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Ilustración de una vieja hilandería de ladrillo con chimenea y carreteles de hilo, unida por un hilo dorado a un tablero con los negocios que la reemplazaron: un paraguas de seguros, una locomotora, una caja de bombones y una casa.">
+  <rect width="800" height="450" fill="#1F4A3A"/>
+  <!-- cielo y luna -->
+  <circle cx="90" cy="70" r="22" fill="#C9962E"/>
+  <!-- hilandería de ladrillo -->
+  <rect x="230" y="70" width="26" height="150" fill="#8A5A2B"/>
+  <rect x="226" y="64" width="34" height="10" fill="#A8492A"/>
+  <path d="M243 58 C 250 40, 236 30, 248 14" fill="none" stroke="#D9C9A3" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+  <rect x="40" y="150" width="300" height="140" fill="#A8492A"/>
+  <path d="M40 150 L40 120 L90 150 L90 120 L140 150 L140 120 L190 150 L190 120 L240 150 L240 120 L290 150 L290 120 L340 150 Z" fill="#8A5A2B"/>
+  <g fill="#C9962E">
+    <rect x="60" y="172" width="34" height="40" rx="2"/><rect x="114" y="172" width="34" height="40" rx="2"/><rect x="168" y="172" width="34" height="40" rx="2"/><rect x="222" y="172" width="34" height="40" rx="2"/><rect x="276" y="172" width="34" height="40" rx="2"/>
+  </g>
+  <g fill="#E9DFC6" opacity="0.55">
+    <rect x="60" y="228" width="34" height="40" rx="2"/><rect x="114" y="228" width="34" height="40" rx="2"/><rect x="222" y="228" width="34" height="40" rx="2"/><rect x="276" y="228" width="34" height="40" rx="2"/>
+  </g>
+  <rect x="168" y="236" width="34" height="54" fill="#5E3B1C"/>
+  <g stroke="#8A5A2B" stroke-width="2"><line x1="77" y1="172" x2="77" y2="212"/><line x1="131" y1="172" x2="131" y2="212"/><line x1="185" y1="172" x2="185" y2="212"/><line x1="239" y1="172" x2="239" y2="212"/><line x1="293" y1="172" x2="293" y2="212"/></g>
+  <text x="190" y="144" text-anchor="middle" font-family="Georgia, 'Source Serif 4', serif" font-size="20" font-weight="700" fill="#F6F1E7">1888</text>
+  <!-- suelo -->
+  <rect x="0" y="330" width="800" height="120" fill="#163729"/>
+  <rect x="0" y="326" width="800" height="6" fill="#2C5C49"/>
+  <!-- carreteles de hilo -->
+  <g>
+    <rect x="70" y="296" width="44" height="8" rx="2" fill="#8A5A2B"/><rect x="76" y="304" width="32" height="30" fill="#F6F1E7"/><rect x="70" y="334" width="44" height="8" rx="2" fill="#8A5A2B"/>
+    <rect x="130" y="304" width="44" height="8" rx="2" fill="#8A5A2B"/><rect x="136" y="312" width="32" height="22" fill="#C9962E"/><rect x="130" y="334" width="44" height="8" rx="2" fill="#8A5A2B"/>
+  </g>
+  <!-- hilo dorado que se transforma -->
+  <path d="M168 322 C 260 400, 360 380, 420 300 S 470 200, 470 210" fill="none" stroke="#C9962E" stroke-width="5" stroke-linecap="round"/>
+  <!-- tablero del holding -->
+  <rect x="470" y="60" width="290" height="250" rx="6" fill="#F6F1E7"/>
+  <rect x="470" y="60" width="290" height="250" rx="6" fill="none" stroke="#D9C9A3" stroke-width="3"/>
+  <line x1="615" y1="76" x2="615" y2="294" stroke="#D9C9A3" stroke-width="2"/>
+  <line x1="486" y1="185" x2="744" y2="185" stroke="#D9C9A3" stroke-width="2"/>
+  <!-- paraguas (seguros) -->
+  <path d="M500 140 A 42 42 0 0 1 584 140 Z" fill="#1F4A3A"/>
+  <path d="M500 140 Q 511 132 521 140 Q 532 132 542 140 Q 553 132 563 140 Q 574 132 584 140" fill="#F6F1E7"/>
+  <rect x="540" y="98" width="4" height="62" fill="#8A5A2B"/>
+  <path d="M544 160 q 0 10 -10 10 q -8 0 -8 -8" fill="none" stroke="#8A5A2B" stroke-width="4"/>
+  <!-- locomotora -->
+  <rect x="640" y="110" width="70" height="36" rx="4" fill="#1F4A3A"/>
+  <rect x="696" y="92" width="34" height="54" rx="3" fill="#2C5C49"/>
+  <rect x="704" y="100" width="18" height="16" fill="#C9962E"/>
+  <rect x="652" y="94" width="12" height="18" fill="#1F4A3A"/>
+  <g fill="#8A5A2B"><circle cx="660" cy="152" r="10"/><circle cx="690" cy="152" r="10"/><circle cx="718" cy="152" r="10"/></g>
+  <rect x="632" y="162" width="104" height="4" fill="#8A5A2B"/>
+  <!-- caja de bombones -->
+  <rect x="496" y="216" width="96" height="58" rx="4" fill="#A8492A"/>
+  <g fill="#5E3B1C"><circle cx="516" cy="235" r="8"/><circle cx="544" cy="235" r="8"/><circle cx="572" cy="235" r="8"/><circle cx="516" cy="257" r="8"/><circle cx="544" cy="257" r="8"/><circle cx="572" cy="257" r="8"/></g>
+  <!-- casa -->
+  <rect x="654" y="236" width="64" height="40" fill="#2C5C49"/>
+  <path d="M646 238 L686 206 L726 238 Z" fill="#C9962E"/>
+  <rect x="678" y="252" width="14" height="24" fill="#F6F1E7"/>
+  <!-- etiqueta -->
+  <text x="615" y="350" text-anchor="middle" font-family="Georgia, 'Source Serif 4', serif" font-size="22" font-weight="700" fill="#C9962E">1955 · hoy</text>
+  <!-- tijera de costura sobre la mesa -->
+  <g fill="none" stroke="#D9C9A3" stroke-width="4"><circle cx="300" cy="404" r="10"/><circle cx="300" cy="428" r="10"/><path d="M309 400 L360 420 M309 432 L360 412"/></g>
+</svg>

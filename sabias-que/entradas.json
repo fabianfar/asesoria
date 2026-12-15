@@ -1,7 +1,7 @@
 {
   "proxima": {
-    "titulo": "Berkshire Hathaway, de textil a holding",
-    "publicado": "2026-12-15"
+    "titulo": "La Bolsa de Comercio de Buenos Aires (1854)",
+    "publicado": "2026-12-22"
   },
   "entradas": [
     {
@@ -162,6 +162,50 @@
       "imagen": "img/004-warren-buffett.svg",
       "imagen_alt": "Ilustración de un escritorio de lectura con una lámpara encendida, un libro abierto, una pila de informes anuales y un gráfico que crece durante décadas, con una casa sencilla de Omaha por la ventana.",
       "publicado": "2026-12-08"
+    },
+    {
+      "id": "berkshire-hathaway",
+      "numero": 5,
+      "titulo": "Berkshire Hathaway, de textil a holding",
+      "pais": "Estados Unidos",
+      "anio": 1955,
+      "epoca": "1888 · hoy",
+      "categoria": "Empresas",
+      "serie": "Buffett y Berkshire Hathaway",
+      "etiquetas": [
+        "Berkshire Hathaway",
+        "Warren Buffett",
+        "holding",
+        "seguros",
+        "New Bedford",
+        "Greg Abel"
+      ],
+      "resumen": [
+        "Berkshire Hathaway empezó como una fábrica de telas. Sus raíces son dos textiles de Massachusetts: Hathaway Manufacturing, fundada en 1888 en New Bedford por Horatio Hathaway, y Berkshire Cotton Manufacturing, de 1889, que en 1929 pasó a ser Berkshire Fine Spinning Associates. En 1955 se fusionaron: la nueva Berkshire Hathaway tenía 15 plantas y más de 12.000 trabajadores, pero el negocio textil ya venía en baja.",
+        "En 1962 Warren Buffett empezó a comprar sus acciones a US$ 7,50 porque las veía baratas. En 1964 acordó de palabra vendérselas a la empresa a US$ 11,50, pero la oferta escrita del gerente, Seabury Stanton, llegó a US$ 11,375. Molesto, Buffett compró más acciones y en 1965 tomó el control.",
+        "En 1967 compró la aseguradora National Indemnity por US$ 8,6 millones, y los seguros pasaron a ser el corazón del grupo. Después llegaron See's Candies (1972), el control total de GEICO (1996) y el ferrocarril BNSF (2010); las últimas operaciones textiles cerraron en 1985. En agosto de 2024 fue la primera empresa no tecnológica de EE.UU. en valer más de US$ 1 billón. Desde 2026 la conduce Greg Abel."
+      ],
+      "enlaces": [
+        {
+          "texto": "Berkshire Hathaway en Wikipedia (en inglés)",
+          "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway"
+        },
+        {
+          "texto": "Hathaway Mills, el origen en New Bedford (en inglés)",
+          "url": "https://en.wikipedia.org/wiki/Hathaway_Mills"
+        },
+        {
+          "texto": "Berkshire Fine Spinning Associates (en inglés)",
+          "url": "https://en.wikipedia.org/wiki/Berkshire_Fine_Spinning_Associates"
+        },
+        {
+          "texto": "Greg Abel queda solo al frente de Berkshire, Reuters en The Standard (en inglés)",
+          "url": "https://www.thestandard.com.hk/finance/article/350315/Greg-Abel-on-his-own-at-Berkshire-following-Warren-Buffetts-death"
+        }
+      ],
+      "imagen": "img/005-berkshire-hathaway.svg",
+      "imagen_alt": "Ilustración de una vieja hilandería de ladrillo con chimenea y carreteles de hilo, unida por un hilo dorado a un tablero con los negocios que la reemplazaron: un paraguas de seguros, una locomotora, una caja de bombones y una casa.",
+      "publicado": "2026-12-15"
     }
   ]
 }
