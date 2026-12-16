@@ -1,7 +1,9 @@
 {
- "asof": "2026-12-16T04:26:29-03:00",
+ "asof": "2026-12-16T06:11:29-03:00",
  "stale": false,
  "items": [
+  {"title":"Inflación: tras el 1,5% de noviembre, cómo cierra 2026 y qué mirar de cara al año electoral","link":"https://www.cronista.com/economia-politica/inflacion-tras-el-15-de-noviembre-como-cierra-2026-y-que-mirar-de-cara-al-ano-electoral/","source":"El Cronista","published":"2026-12-16T06:00:01-03:00","region":"ar","topic":"general"},
+  {"title":"Acuerdo con el FMI: las claves del plan de contingencia contra la volatilidad electoral","link":"https://www.cronista.com/economia-politica/acuerdo-con-el-fmi-las-claves-del-plan-de-contingencia-contra-la-volatilidad-electoral/","source":"El Cronista","published":"2026-12-16T06:00:01-03:00","region":"global","topic":"gob-ar"},
   {"title":"Luz verde del FMI: pidió al Gobierno seguir sumando dólares a las reservas y darle flexibilidad al tipo de cambio","link":"https://www.lanacion.com.ar/economia/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-girara-us900-millones-nid15122026/","source":"La Nación","published":"2026-12-16T03:40:28-03:00","region":"global","topic":"dolar"},
   {"title":"Caputo confirmó que analiza una recompra de deuda y que busca el respaldo de Estados Unidos","link":"https://www.lanacion.com.ar/economia/luis-caputo-destaco-la-relacion-fluida-con-eeuu-y-dijo-que-el-riesgo-pais-sube-por-y-el-lio-nid15122026/","source":"La Nación","published":"2026-12-16T03:38:30-03:00","region":"us","topic":"bcra"},
   {"title":"La inflación se desaceleró a 1,5% en noviembre y cerrará el año en torno al 30%","link":"https://www.lanacion.com.ar/economia/la-inflacion-se-desacelero-a-15-en-noviembre-y-cerrara-el-ano-en-torno-al-30-nid15122026/","source":"La Nación","published":"2026-12-16T02:51:49-03:00","region":"ar","topic":"general"},
@@ -19,17 +21,15 @@
   {"title":"El FMI advirtió que la debilidad económica podría presionar al dólar en 2027 y detalló el plan de intervención oficial","link":"https://www.lanacion.com.ar/economia/el-fmi-advirtio-que-la-debilidad-economica-podria-presionar-al-dolar-en-2027-y-detallo-el-plan-de-nid15122026/","source":"La Nación","published":"2026-12-15T22:17:01-03:00","region":"global","topic":"dolar"},
   {"title":"El fantasma de la inflación, la maquinita y el plan platita: el video hecho con IA con el que Milei festejó la inflación de 1,5%","link":"https://www.infobae.com/economia/2026/12/15/el-fantasma-de-la-inflacion-la-maquinita-y-el-plan-platita-el-video-hecho-con-ia-con-el-que-milei-festejo-la-inflacion-de-15/","source":"Infobae","published":"2026-12-15T22:07:18-03:00","region":"ar","topic":"gob-ar"},
   {"title":"El FMI le otorgó un waiver a la Argentina por no cumplir las metas fiscales de junio","link":"https://www.ambito.com/economia/el-fmi-le-otorgo-un-waiver-la-argentina-no-cumplir-las-metas-fiscales-junio-n6356308","source":"Ámbito","published":"2026-12-15T21:42:00-03:00","region":"ar","topic":"gob-ar"},
-  {"title":"Argentina aprobó ante el FMI, pero las reservas no alcanzan: el duro planteo sobre el dólar y un “plan B”","link":"https://www.cronista.com/economia-politica/argentina-paso-el-examen-del-fmi-y-recibe-us-900-millones-pero-con-necesidades-financieras-y-riesgo-pais-en-la-mira/","source":"El Cronista","published":"2026-12-15T21:31:47-03:00","region":"ar","topic":"dolar"},
-  {"title":"Javier Milei en el CEO Forum of the Americas: “Nosotros necesitamos rolear, no tomar deuda”","link":"https://www.cronista.com/economia-politica/javier-milei-en-el-ceo-forum-of-the-americas-nosotros-necesitamos-rolear-no-tomar-deuda/","source":"El Cronista","published":"2026-12-15T21:08:38-03:00","region":"ar","topic":"gob-ar"},
-  {"title":"El pueblo escondido de San Luis que está a más de 1600 metros de altura, tiene casas de piedra y donde se dice que los turistas pueden encontrar oro","link":"https://www.cronista.com/clase/break/el-pueblo-escondido-de-san-luis-que-esta-a-mas-de-1600-metros-de-altura-tiene-casas-de-piedra-y-donde-se-dice-que-los-turistas-pueden-encontrar-oro/","source":"El Cronista","published":"2026-12-15T20:50:00-03:00","region":"global","topic":"general"}
+  {"title":"Argentina aprobó ante el FMI, pero las reservas no alcanzan: el duro planteo sobre el dólar y un “plan B”","link":"https://www.cronista.com/economia-politica/argentina-paso-el-examen-del-fmi-y-recibe-us-900-millones-pero-con-necesidades-financieras-y-riesgo-pais-en-la-mira/","source":"El Cronista","published":"2026-12-15T21:31:47-03:00","region":"ar","topic":"dolar"}
  ],
  "feeds": [
-  {"nombre":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/category/economia/","ok":true,"items":100,"relevantes":29},
+  {"nombre":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/category/economia/","ok":true,"items":100,"relevantes":28},
   {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/finanzas.xml","ok":true,"items":20,"relevantes":16},
   {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/economia.xml","ok":true,"items":20,"relevantes":13},
-  {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":100,"relevantes":11},
+  {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":100,"relevantes":13},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/finanzas","ok":true,"items":21,"relevantes":14},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/economia","ok":true,"items":22,"relevantes":11},
-  {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":100,"relevantes":22}
+  {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":100,"relevantes":19}
  ]
 }
