@@ -1,10 +1,10 @@
 {
- "asof": "2026-12-17T20:35:57-03:00",
+ "asof": "2026-12-17T20:52:37-03:00",
  "stale": false,
  "items": [
-  {"title":"El BCRA suspendió la operatoria de un banco regional por 30 días: qué tienen que saber sus clientes","link":"https://www.infobae.com/economia/2026/12/17/el-bcra-suspendio-la-operatoria-de-un-banco-regional-por-30-dias-que-tienen-que-saber-sus-clientes/","source":"Infobae","published":"2026-12-17T20:22:10-03:00","region":"ar","topic":"bcra"},
+  {"title":"El BCRA suspendió la operatoria de un banco regional por 30 días: qué tienen que saber sus clientes","link":"https://www.infobae.com/economia/2026/12/17/el-bcra-suspendio-la-operatoria-de-un-banco-regional-por-30-dias-que-tienen-que-saber-sus-clientes/","source":"Infobae","published":"2026-12-17T20:34:15-03:00","region":"ar","topic":"bcra"},
   {"title":"Marín aseguró que el GNL de YPF está blindado del riesgo electoral: los dólares de 2027 y qué pasará con el precio de la nafta","link":"https://www.cronista.com/economia-politica/marin-aseguro-que-el-gnl-de-ypf-esta-blindado-del-riesgo-electoral-los-dolares-de-2027-y-que-pasara-con-el-precio-de-la-nafta/","source":"El Cronista","published":"2026-12-17T20:19:21-03:00","region":"ar","topic":"general"},
-  {"title":"El BCRA suspendió al Banco Masventas por 30 días y el Galicia se hará cargo de sus depósitos","link":"https://www.ambito.com/finanzas/el-bcra-suspendio-al-banco-masventas-30-dias-y-el-galicia-se-hara-cargo-sus-depositos-n6357188","source":"Ámbito","published":"2026-12-17T19:36:00-03:00","region":"ar","topic":"bcra"},
+  {"title":"El BCRA suspendió al Banco Masventas por 30 días y Galicia absorberá sus depósitos","link":"https://www.iprofesional.com/economia/472579-el-bcra-suspendio-al-banco-masventas-por-30-dias-y-galicia-absorbera-sus-depositos","source":"iProfesional","published":"2026-12-17T19:54:00-03:00","region":"ar","topic":"bcra"},
   {"title":"Superávit, inflación cero y dólar a raya: Milei revive su apuesta ante el desafío electoral","link":"https://www.cronista.com/columnistas/superavit-e-inflacion-cero-y-dolar-a-raya-milei-revive-su-apuesta-ante-el-desafio-electoral/","source":"El Cronista","published":"2026-12-17T19:23:20-03:00","region":"ar","topic":"dolar"},
   {"title":"Milei celebró la baja en la inflación mayorista y sugirió que podría dar otro recital: “Debería llamar a la banda presidencial”","link":"https://www.lanacion.com.ar/politica/el-gobierno-celebro-la-baja-en-la-inflacion-mayorista-deberia-llamar-a-la-banda-presidencial-nid17122026/","source":"La Nación","published":"2026-12-17T19:18:53-03:00","region":"ar","topic":"gob-ar"},
   {"title":"El dólar blue perdió contra la inflación en 10 de los últimos 11 veranos: qué pasará ahora","link":"https://www.iprofesional.com/finanzas/472563-dolar-blue-perdio-contra-inflacion-en-10-de-los-ultimos-11-veranos-que-pasara-ahora","source":"iProfesional","published":"2026-12-17T19:10:00-03:00","region":"ar","topic":"dolar"},
@@ -29,7 +29,7 @@
   {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/economia.xml","ok":true,"items":20,"relevantes":10},
   {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":100,"relevantes":23},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/finanzas","ok":true,"items":20,"relevantes":17},
-  {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/economia","ok":true,"items":22,"relevantes":11},
+  {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/economia","ok":true,"items":22,"relevantes":12},
   {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":99,"relevantes":26}
  ]
 }
