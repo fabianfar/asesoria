@@ -713,6 +713,29 @@ def leer_tasa(fetcher, cfg, t, now):
     return out
 
 
+def previo_historico(fetcher, url, nuevo):
+    """Si el indicador no tiene dato del día anterior, lo toma de una serie histórica
+    (lista de {fecha, valor|venta}): el último dato con fecha anterior a la del indicador."""
+    if not nuevo or nuevo.get("prev") is not None:
+        return nuevo
+    fn = str(nuevo.get("fecha") or "")[:10]
+    if not fn:
+        return nuevo
+    try:
+        mejor = None
+        for it in fetcher.get_json(url) or []:
+            f = str(it.get("fecha") or "")[:10]
+            v = _valor_ind(it)
+            if f and f < fn and v is not None and (mejor is None or f > mejor[0]):
+                mejor = (f, v)
+        if mejor:
+            nuevo["prev"] = mejor[1]
+            nuevo["prev_fecha"] = mejor[0]
+    except Exception as e:  # noqa: BLE001 - sin histórico, la tarjeta queda "var. s/d"
+        log("histórico no disponible para %s (%s)" % (url.split("/")[-1], str(e)[:80]))
+    return nuevo
+
+
 def parse_dolarapi(data, ahora):
     out = {}
     for it in data:
@@ -802,6 +825,7 @@ def main(argv=None):
             raise ValueError("respuesta sin oficial/mayorista/blue")
         for k in d:
             arrastrar_previo(d[k], prev_ind.get(k))
+            previo_historico(fetcher, cfg["apis"]["historico_dolar"].format(casa=k), d[k])
         ind_ext.update(d)
         fuentes["dolarapi"] = {"estado": "ok"}
         log("dolarapi: OK (%s)" % ", ".join(sorted(d)))
@@ -820,6 +844,7 @@ def main(argv=None):
             raise ValueError("sin valor")
         ind_ext["riesgo_pais"] = arrastrar_previo({"valor": val, "fuente": "argentinadatos.com", "fecha": str(j.get("fecha"))[:10]},
                                                   prev_ind.get("riesgo_pais"))
+        previo_historico(fetcher, cfg["apis"]["historico_riesgo_pais"], ind_ext["riesgo_pais"])
         fuentes["riesgo_pais"] = {"estado": "ok"}
         log("riesgo país: OK (%s)" % val)
     except Exception as e:  # noqa: BLE001

@@ -73,7 +73,9 @@
   "dolarapi": "https://dolarapi.com/v1/dolares",
   "riesgo_pais": "https://api.argentinadatos.com/v1/finanzas/indices/riesgo-pais/ultimo",
   "cer": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/30",
-  "bcra_monetarias": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias"
+  "bcra_monetarias": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias",
+  "historico_dolar": "https://api.argentinadatos.com/v1/cotizaciones/dolares/{casa}",
+  "historico_riesgo_pais": "https://api.argentinadatos.com/v1/finanzas/indices/riesgo-pais"
  },
  "noticias": {
   "horas_maximas": 36,
