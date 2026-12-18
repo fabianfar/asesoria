@@ -675,6 +675,44 @@ def arrastrar_previo(nuevo, previo):
     return nuevo
 
 
+def parse_serie_bcra(series):
+    """Serie de la API BCRA v4.0 -> lista ordenada de (fecha, valor), de la más vieja a la más nueva."""
+    det = []
+    if isinstance(series, dict):
+        for r in series.get("results") or []:
+            det.extend(r.get("detalle") or [])
+    else:
+        det = series or []
+    pts = {}
+    for it in det:
+        try:
+            pts[str(it["fecha"])[:10]] = float(it["valor"])
+        except (KeyError, TypeError, ValueError):
+            continue
+    return sorted(pts.items())
+
+
+def leer_tasa(fetcher, cfg, t, now):
+    """Último dato de una tasa del BCRA y el dato hábil anterior (prev), con la descripción oficial validada."""
+    base = cfg["apis"]["bcra_monetarias"]
+    hoy = now.date()
+    cat = fetcher.get_json("%s?idVariable=%d" % (base, t["id"]))
+    res = (cat or {}).get("results") or []
+    desc = str((res[0] if res else {}).get("descripcion") or "")
+    if t["debe_contener"].lower() not in desc.lower():
+        raise ValueError("la variable %d no es la esperada (%r)" % (t["id"], desc[:80]))
+    url = "%s/%d?desde=%s&hasta=%s&limit=100" % (base, t["id"], (hoy - dt.timedelta(days=20)).isoformat(), hoy.isoformat())
+    pts = [p for p in parse_serie_bcra(fetcher.get_json(url)) if p[0] <= hoy.isoformat()]
+    if not pts:
+        raise ValueError("serie vacía")
+    f, v = pts[-1]
+    out = {"valor": round(v, 2), "fuente": "BCRA (API Estadísticas Monetarias v4.0, variable %d): %s" % (t["id"], desc), "fecha": f}
+    if len(pts) > 1:
+        out["prev"] = round(pts[-2][1], 2)
+        out["prev_fecha"] = pts[-2][0]
+    return out
+
+
 def parse_dolarapi(data, ahora):
     out = {}
     for it in data:
@@ -791,6 +829,25 @@ def main(argv=None):
             v = dict(prev_ind["riesgo_pais"])
             v["stale"] = True
             ind_ext["riesgo_pais"] = v
+
+    # tasas de referencia (BCRA): TAMAR y plazo fijo a 30 días
+    errores_t, ok_t = [], []
+    for t in cfg.get("tasas") or []:
+        try:
+            ind_ext[t["clave"]] = leer_tasa(fetcher, cfg, t, now)
+            ok_t.append(t["clave"])
+            log("tasa %s: OK (%s%% al %s)" % (t["clave"], ind_ext[t["clave"]]["valor"], ind_ext[t["clave"]]["fecha"]))
+        except Exception as e:  # noqa: BLE001
+            errores_t.append("%s: %s" % (t["clave"], str(e)[:80]))
+            log("tasa %s: no disponible (%s)" % (t["clave"], str(e)[:100]))
+            if prev_ind.get(t["clave"]):
+                v = dict(prev_ind[t["clave"]])
+                v["stale"] = True
+                ind_ext[t["clave"]] = v
+    if cfg.get("tasas"):
+        fuentes["tasas"] = {"estado": "ok" if not errores_t else ("parcial" if ok_t else "error")}
+        if errores_t:
+            fuentes["tasas"]["detalle"] = " | ".join(errores_t)[:160]
 
     # --------------------------------------------------------------- data912
     market_out = None
@@ -915,7 +972,7 @@ def construir_mercado(cfg, fetcher, cal, now, rueda, instrumentos, snapshot, sec
             ind[nombre] = v
         else:
             ind[nombre] = None
-    for k in ("oficial", "mayorista", "blue", "riesgo_pais"):
+    for k in ("oficial", "mayorista", "blue", "riesgo_pais", "tamar", "plazo_fijo"):
         ind[k] = ind_ext.get(k)
 
     # --- CER
@@ -1028,10 +1085,10 @@ def _guardar_estado(data_dir, status_prev, fuentes, market_prev, rueda_nueva, no
             atomic_write(data_dir / "market.json", txt)
             cambios.append("market.json")
     elif market_prev is not None and ind_ext:
-        # solo indicadores (dólar/riesgo país) pueden haber cambiado
+        # solo indicadores (dólar/riesgo país/tasas) pueden haber cambiado
         mp = json.loads(json.dumps(market_prev))
         ind = mp.get("indicadores") or {}
-        for k in ("oficial", "mayorista", "blue", "riesgo_pais"):
+        for k in ("oficial", "mayorista", "blue", "riesgo_pais", "tamar", "plazo_fijo"):
             if ind_ext.get(k) is not None:
                 ind[k] = ind_ext[k]
         mp["indicadores"] = ind
