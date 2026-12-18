@@ -6,6 +6,8 @@ name: Actualizar Pizarra de Mercado
 #   20:10 UTC = 17:10 ART  (cierre de rueda)
 #   20:40 UTC = 17:40 ART  (cierre de rueda, reintento)
 #   21:30 UTC = 18:30 ART  (cierre de rueda, reintento)
+#   02:30 UTC = 23:30 ART  (cierre del riesgo país y del dólar, que se publican más tarde;
+#                           es el día siguiente en UTC, por eso va de martes a sábado)
 # GitHub puede demorar los cron (a veces 10-30 min) y desactiva los schedules de repos inactivos 60 días.
 on:
   schedule:
@@ -14,6 +16,7 @@ on:
     - cron: "10 20 * * 1-5"
     - cron: "40 20 * * 1-5"
     - cron: "30 21 * * 1-5"
+    - cron: "30 2 * * 2-6"
   workflow_dispatch:
     inputs:
       force:
