@@ -643,6 +643,38 @@ def actualizar_noticias(fetcher, cfg, now, previo):
 # --------------------------------------------------------------------------
 # indicadores
 # --------------------------------------------------------------------------
+def _valor_ind(o):
+    """Valor que se muestra de un indicador: venta (dólares de dolarapi) o valor."""
+    if not o:
+        return None
+    v = o.get("venta")
+    return num(v) if v is not None else num(o.get("valor"))
+
+
+def arrastrar_previo(nuevo, previo):
+    """Agrega al indicador nuevo el dato del día hábil anterior (prev, prev_fecha).
+
+    Si el dato nuevo es de un día posterior al guardado, el guardado pasa a ser
+    el previo. Si es del mismo día, se conserva el previo que ya tenía. Así la
+    variación se mide siempre contra el último dato del día anterior.
+    """
+    if not nuevo or not previo:
+        return nuevo
+    fn = str(nuevo.get("fecha") or "")[:10]
+    fp = str(previo.get("fecha") or "")[:10]
+    if not fn or not fp:
+        return nuevo
+    if fn > fp:
+        v = _valor_ind(previo)
+        if v is not None:
+            nuevo["prev"] = v
+            nuevo["prev_fecha"] = fp
+    elif fn == fp and previo.get("prev") is not None:
+        nuevo["prev"] = previo["prev"]
+        nuevo["prev_fecha"] = previo.get("prev_fecha")
+    return nuevo
+
+
 def parse_dolarapi(data, ahora):
     out = {}
     for it in data:
@@ -730,6 +762,8 @@ def main(argv=None):
         d = parse_dolarapi(fetcher.get_json(cfg["apis"]["dolarapi"]), now)
         if not d:
             raise ValueError("respuesta sin oficial/mayorista/blue")
+        for k in d:
+            arrastrar_previo(d[k], prev_ind.get(k))
         ind_ext.update(d)
         fuentes["dolarapi"] = {"estado": "ok"}
         log("dolarapi: OK (%s)" % ", ".join(sorted(d)))
@@ -746,7 +780,8 @@ def main(argv=None):
         val = num(j.get("valor"))
         if val is None:
             raise ValueError("sin valor")
-        ind_ext["riesgo_pais"] = {"valor": val, "fuente": "argentinadatos.com", "fecha": str(j.get("fecha"))[:10]}
+        ind_ext["riesgo_pais"] = arrastrar_previo({"valor": val, "fuente": "argentinadatos.com", "fecha": str(j.get("fecha"))[:10]},
+                                                  prev_ind.get("riesgo_pais"))
         fuentes["riesgo_pais"] = {"estado": "ok"}
         log("riesgo país: OK (%s)" % val)
     except Exception as e:  # noqa: BLE001
@@ -844,16 +879,36 @@ def construir_mercado(cfg, fetcher, cal, now, rueda, instrumentos, snapshot, sec
         if a and b and num(a.get("c"), 0) > 0 and num(b.get("c"), 0) > 0 and opero(a) and opero(b):
             return num(a["c"]) / num(b["c"])
         return None
+
+    def par_previo(pesos, usd):
+        # cierre anterior implícito de cada lámina: c / (1 + variación %)
+        a, b = todas.get(pesos), todas.get(usd)
+        if not (a and b) or a.get("pct_change") is None or b.get("pct_change") is None:
+            return None
+        pa, pb = num(a.get("pct_change")), num(b.get("pct_change"))
+        ca, cb = num(a.get("c"), 0), num(b.get("c"), 0)
+        if pa is None or pb is None or ca <= 0 or cb <= 0 or pa <= -100 or pb <= -100:
+            return None
+        return (ca / (1 + pa / 100.0)) / (cb / (1 + pb / 100.0))
     mep = par(tc["mep_ticker_pesos"], tc["mep_ticker_usd"])
     ccl = par(tc["mep_ticker_pesos"], tc["ccl_ticker_usd"])
+    mep_prev = par_previo(tc["mep_ticker_pesos"], tc["mep_ticker_usd"]) if mep is not None else None
+    ccl_prev = par_previo(tc["mep_ticker_pesos"], tc["ccl_ticker_usd"]) if ccl is not None else None
     alt = tc.get("alternativa")
     if mep is None and alt:
         mep = par(alt, alt + "D")
-        ccl = ccl if ccl is not None else par(alt, alt + "C")
+        mep_prev = par_previo(alt, alt + "D") if mep is not None else None
+        if ccl is None:
+            ccl = par(alt, alt + "C")
+            ccl_prev = par_previo(alt, alt + "C") if ccl is not None else None
     prev_ind = (market_prev or {}).get("indicadores") or {}
-    for nombre, val, det in (("mep", mep, "AL30 / AL30D"), ("ccl", ccl, "AL30 / AL30C")):
+    rueda_ant = cal.habil_anterior(rueda).isoformat()
+    for nombre, val, det, vprev in (("mep", mep, "AL30 / AL30D", mep_prev), ("ccl", ccl, "AL30 / AL30C", ccl_prev)):
         if val is not None:
             ind[nombre] = {"valor": round(val, 2), "fuente": "Cálculo propio: %s (data912/BYMA)" % det, "fecha": rueda.isoformat()}
+            if vprev is not None:
+                ind[nombre]["prev"] = round(vprev, 2)
+                ind[nombre]["prev_fecha"] = rueda_ant
         elif prev_ind.get(nombre):
             v = dict(prev_ind[nombre])
             v["stale"] = True

@@ -435,6 +435,18 @@
   .chip.stale{ border-style:dashed; }
   .chip .up{ color:var(--good); font-weight:600; }
   .chip .dn{ color:var(--bad); font-weight:600; }
+  /* dólar y riesgo país destacados */
+  .ind-strip{ display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px; margin-top:16px; max-width:720px; }
+  .ind-card{ background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:10px 13px 9px; }
+  .ind-card.stale{ border-style:dashed; }
+  .ind-card .lbl{ font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-muted); font-weight:600; }
+  .ind-card .val{ font-family:"IBM Plex Mono",monospace; font-size:23px; font-weight:600; color:var(--ink); line-height:1.25; margin-top:3px; white-space:nowrap; }
+  .ind-card .val small{ font-size:13px; font-weight:500; color:var(--ink-2); margin-left:3px; }
+  .ind-card .chg{ font-family:"IBM Plex Mono",monospace; font-size:14px; font-weight:600; margin-top:2px; white-space:nowrap; color:var(--ink-muted); }
+  .ind-card .chg.up{ color:var(--good); }
+  .ind-card .chg.dn{ color:var(--bad); }
+  .ind-card .chg .tri{ font-size:12px; margin-right:3px; }
+  @media (max-width:560px){ .ind-strip{ grid-template-columns:repeat(2,1fr); } .ind-card .val{ font-size:20px; } }
 
   /* pestañas */
   .tabs{ flex-wrap:wrap; gap:0 4px; }
@@ -608,6 +620,7 @@
       </div>
       <h1>Pizarra de Mercado AR</h1>
       <p class="sub" id="sub">Noticias, renta fija argentina, CEDEARs, acciones y letras, más una calculadora de cupones. Información con fines educativos.</p>
+      <div class="ind-strip" id="ind-strip" aria-label="Dólar y riesgo país"></div>
       <div class="chips" id="chips" aria-label="Indicadores"></div>
     </div>
     <div class="asof" id="asof"><div class="line">Cargando datos…</div></div>
@@ -1070,17 +1083,37 @@
     var age = dayNum(todayISO()) - dayNum(M.rueda);
     if (age > 4) asof.appendChild(h('div', {class:'stale-note'}, 'Atención: la última rueda publicada es de hace ' + age + ' días. Puede haberse interrumpido la actualización automática.'));
     var ind = M.indicadores || {};
-    function ic(key, label, getter, fmt){
+    var strip = $('ind-strip'); clear(strip);
+    // Tarjeta grande: valor, variación % contra el dato del día anterior, en verde o rojo con ▲/▼.
+    function ic(key, label, getter, fmt, unit){
       var o = ind[key]; if (!o) return;
       var v = getter(o); if (v == null) return;
-      chips.appendChild(chip(label, fmt(v), (o.fuente || '') + (o.fecha ? ' · ' + (o.fecha.length > 10 ? fmtDT(o.fecha) : fmtDate(o.fecha)) : '') + (o.stale ? ' · dato previo' : ''), o.stale));
+      var prev = o.prev != null ? +o.prev : null;
+      var pct = prev ? (v / prev - 1) * 100 : null;
+      var tip = (o.fuente || '') + (o.fecha ? ' · ' + (o.fecha.length > 10 ? fmtDT(o.fecha) : fmtDate(o.fecha)) : '') + (o.stale ? ' · dato previo' : '');
+      var chg;
+      if (pct == null){
+        chg = h('div', {class:'chg'}, 'var. s/d');
+      } else {
+        var r = parseFloat(pct.toFixed(2));
+        var cls = r > 0 ? 'up' : r < 0 ? 'dn' : 'eq';
+        var tri = r > 0 ? '▲' : r < 0 ? '▼' : '=';
+        tip += ' · variación contra ' + fmtN(prev, unit ? 0 : 2) + (o.prev_fecha ? ' (' + fmtDate(o.prev_fecha) + ')' : '');
+        chg = h('div', {class:'chg ' + cls, 'aria-label': (r > 0 ? 'sube ' : r < 0 ? 'baja ' : 'sin cambios ') + fmtPct(Math.abs(r))},
+          [h('span', {class:'tri', 'aria-hidden':'true'}, tri), fmtPct(r)]);
+      }
+      strip.appendChild(h('div', {class:'ind-card' + (o.stale ? ' stale' : ''), title: tip}, [
+        h('div', {class:'lbl'}, label),
+        h('div', {class:'val tab-nums'}, unit ? [fmt(v), h('small', null, unit)] : fmt(v)),
+        chg
+      ]));
     }
-    ic('mep', 'MEP', function(o){ return o.valor; }, function(v){ return '$ ' + fmtN(v, 2); });
-    ic('ccl', 'CCL', function(o){ return o.valor; }, function(v){ return '$ ' + fmtN(v, 2); });
-    ic('riesgo_pais', 'Riesgo país', function(o){ return o.valor; }, function(v){ return fmtN(v, 0) + ' pb'; });
+    ic('oficial', 'Dólar oficial', function(o){ return o.venta; }, function(v){ return '$ ' + fmtN(v, 2); });
+    ic('mep', 'Dólar MEP', function(o){ return o.valor; }, function(v){ return '$ ' + fmtN(v, 2); });
+    ic('ccl', 'Dólar CCL', function(o){ return o.valor; }, function(v){ return '$ ' + fmtN(v, 2); });
+    ic('blue', 'Dólar blue', function(o){ return o.venta; }, function(v){ return '$ ' + fmtN(v, 2); });
     ic('mayorista', 'Mayorista', function(o){ return o.venta; }, function(v){ return '$ ' + fmtN(v, 2); });
-    ic('oficial', 'Oficial', function(o){ return o.venta; }, function(v){ return '$ ' + fmtN(v, 2); });
-    ic('blue', 'Blue', function(o){ return o.venta; }, function(v){ return '$ ' + fmtN(v, 2); });
+    ic('riesgo_pais', 'Riesgo país', function(o){ return o.valor; }, function(v){ return fmtN(v, 0); }, 'pb');
     var lead = leadersAvg();
     if (lead != null){
       chips.appendChild(h('span', {class:'chip', title:'Cálculo propio: promedio simple de la variación de las 10 acciones argentinas más operadas por monto. No es el índice Merval.'},
