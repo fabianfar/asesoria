@@ -1,0 +1,8 @@
+{"fecha": "Lunes 21 de diciembre",
+ "nota": "Cierre del viernes 18/12. Plazo fijo: tasa vigente al 21/12.",
+ "tarjetas": [
+  {"nombre":"Dólar oficial (Banco Nación)","valor":"$ 1.650","var":"▲ $ 5","texto":"El que ves en la pizarra del banco, para la venta."},
+  {"nombre":"Dólar MEP","valor":"$ 1.662,91","var":"▲ 1,0 %","texto":"El dólar legal que comprás con bonos desde tu cuenta de inversión."},
+  {"nombre":"S&P Merval","valor":"93.080 puntos","var":"▲ 2,3 %","texto":"El índice de las principales acciones argentinas. En dólares: US$ 53,3."},
+  {"nombre":"Plazo fijo a 30 días (Banco Nación)","valor":"20,25 % anual","var":"","texto":"Por home banking: $ 1.000.000 ganan unos $ 16.600 en un mes."},
+  {"nombre":"Riesgo país","valor":"805 puntos","var":"▼ 11","texto":"Cuánto más que EE.UU. paga Argentina para pedir prestado. Cuanto más bajo, mejor."}]}
