@@ -1,11 +1,11 @@
 {
  "version_script": "1.0.0",
- "ultima_corrida": "2026-12-22T16:32:29-03:00",
- "modo": "intradia",
- "rueda": "2026-12-21",
- "mercado_actualizado": "2026-12-21T18:13:36-03:00",
- "mensaje": "rueda en curso: no se publican precios intradiarios",
- "fuentes": {"rss":{"estado":"ok","detalle":"7 de 7 feeds","hora":"2026-12-22T16:32:29-03:00"},"dolarapi":{"estado":"ok","hora":"2026-12-22T16:32:29-03:00"},"riesgo_pais":{"estado":"ok","hora":"2026-12-22T16:32:29-03:00"},"tasas":{"estado":"ok","hora":"2026-12-22T16:32:29-03:00"},"data912":{"estado":"omitido","detalle":"rueda en curso: no se publican precios intradiarios","hora":"2026-12-22T16:32:29-03:00"},"cer":{"estado":"ok","hora":"2026-12-21T18:13:36-03:00"}},
- "huella": {"hash":"50d4a884ac5dfd1fc59d72fec386c0b92dfda5d9","tickers":21},
+ "ultima_corrida": "2026-12-22T17:59:14-03:00",
+ "modo": "cierre",
+ "rueda": "2026-12-22",
+ "mercado_actualizado": "2026-12-22T17:59:14-03:00",
+ "mensaje": "mercado actualizado",
+ "fuentes": {"rss":{"estado":"ok","detalle":"7 de 7 feeds","hora":"2026-12-22T17:59:14-03:00"},"dolarapi":{"estado":"ok","hora":"2026-12-22T17:59:14-03:00"},"riesgo_pais":{"estado":"ok","hora":"2026-12-22T17:59:14-03:00"},"tasas":{"estado":"ok","hora":"2026-12-22T17:59:14-03:00"},"data912":{"estado":"ok","detalle":"5 de 5 endpoints","hora":"2026-12-22T17:59:14-03:00"},"cer":{"estado":"ok","hora":"2026-12-22T17:59:14-03:00"}},
+ "huella": {"hash":"082433e6cad9bb7f5e085e5e745fcbe17a3420fb","tickers":21},
  "feriados_a_confirmar": ["2027-03-25"]
 }
