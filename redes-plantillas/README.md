@@ -14,7 +14,7 @@ Requiere Playwright con Chromium (ya instalado en la nube de Claude). Si el text
 | `tipo` | Tamaño | Uso | Campos |
 |---|---|---|---|
 | `sabias-portada` | 1080×1350 | 1.ª lámina del carrusel de IG/FB | `numero`, `categoria`, `ilustracion` (ruta al SVG), `leyenda` (lugar · años), `titulo`, `dato` (frase "…" con el dato curioso), `titulo_tam` opcional |
-| `sabias-lamina` | 1080×1350 | Láminas interiores | `etiqueta`, `titulo`, `pagina` ("2/5"), y uno o más de: `fechas` [[año, texto]], `parrafos`, `puntos`, `destacado`; `cierre: true` en la última (enlace + aviso) |
+| `sabias-lamina` | 1080×1350 | Láminas interiores | `etiqueta`, `titulo`, `pagina` ("2/5"), y uno o más de: `fechas` [[año, texto]], `parrafos`, `puntos`, `destacado`; `cierre: true` en la última (enlace + aviso); opcionales `cierre_texto` y `cierre_enlace` para cambiar el recuadro final (por defecto «Leé la historia completa en» + fariasfinanzas.com.ar/sabias-que, pensado para el carrusel del Sabías que) |
 | `sabias-estado` | 1080×1920 | Estado de WhatsApp del Sabías que | los de la portada + `resumen` (1 o 2 frases) |
 | `numeros-estado` | 1080×1920 | Estado de WhatsApp "La semana en 4 números" | `periodo`, `nota` (fecha del cierre), `tarjetas` [{`nombre`, `valor`, `variacion` (con signo + o -), `texto` (qué es, en una línea)}], `dato_util` |
 | `numeros-x` | 1080×1350 | Placa vertical para el hilo de X de los viernes | igual que `numeros-estado`, sin `dato_util`, con `texto` corto |

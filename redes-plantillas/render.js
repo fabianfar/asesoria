@@ -95,7 +95,7 @@ function sabiasLamina(p) {
   if (p.puntos) cuerpo += p.puntos.map((t) => `<div style="display:flex;gap:22px;margin-top:30px"><span style="flex:none;width:18px;height:18px;border-radius:50%;background:var(--dorado);margin-top:14px"></span><p style="font-size:34px;line-height:1.4">${fmt(t)}</p></div>`).join('');
   if (p.destacado) cuerpo += `<div style="margin-top:44px;background:#fff;border-left:10px solid var(--dorado);padding:28px 34px;box-shadow:0 10px 26px rgba(28,35,33,.08)"><p class="serif" style="font-size:36px;font-style:italic;line-height:1.35;color:var(--verde)">${fmt(p.destacado)}</p></div>`;
   if (p.cierre) cuerpo += `<div style="margin-top:56px;background:var(--verde);color:var(--algodon);border-radius:18px;padding:30px 36px">
-    <p style="font-size:30px;font-weight:600;line-height:1.35">Leé la historia completa en<br><span style="color:var(--dorado)">fariasfinanzas.com.ar/sabias-que</span></p></div>
+    <p style="font-size:30px;font-weight:600;line-height:1.35">${p.cierre_texto || 'Leé la historia completa en'}<br><span style="color:var(--dorado)">${p.cierre_enlace || 'fariasfinanzas.com.ar/sabias-que'}</span></p></div>
     <p class="aviso" style="margin-top:18px">Información general, no es recomendación de inversión.</p>`;
   return `<div class="lienzo papel" style="width:1080px;height:1350px"><div class="lomo"></div>
 <div style="padding:80px 80px 0 96px">
