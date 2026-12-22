@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Ilustración de un palacio de piedra clara con cúpula en la esquina, un libro de actas abierto con el año 1854 y una pluma, una pizarra de cotizaciones escrita con tiza y una cinta dorada con los años 1810, 1854, 1916 y 2017.">
+  <rect width="800" height="450" fill="#1F4A3A"/>
+  <!-- edificios de fondo -->
+  <g fill="#2C5C49">
+    <rect x="300" y="110" width="60" height="240"/>
+    <rect x="690" y="90" width="90" height="260"/>
+  </g>
+  <g fill="#3B6B57">
+    <rect x="312" y="126" width="12" height="16"/><rect x="336" y="126" width="12" height="16"/>
+    <rect x="312" y="160" width="12" height="16"/><rect x="336" y="160" width="12" height="16"/>
+    <rect x="704" y="108" width="14" height="18"/><rect x="734" y="108" width="14" height="18"/><rect x="760" y="108" width="12" height="18"/>
+    <rect x="704" y="144" width="14" height="18"/><rect x="734" y="144" width="14" height="18"/><rect x="760" y="144" width="12" height="18"/>
+  </g>
+  <!-- palacio: cuerpo -->
+  <rect x="380" y="150" width="300" height="200" fill="#F6F1E7"/>
+  <rect x="380" y="150" width="300" height="14" fill="#D9C9A3"/>
+  <rect x="380" y="232" width="300" height="8" fill="#E9DFC6"/>
+  <!-- torre de esquina con cúpula -->
+  <rect x="380" y="120" width="96" height="230" fill="#E9DFC6"/>
+  <rect x="374" y="112" width="108" height="12" fill="#D9C9A3"/>
+  <path d="M388 112 Q 428 40 468 112 Z" fill="#C9962E"/>
+  <path d="M404 112 Q 428 62 452 112" fill="none" stroke="#A57A22" stroke-width="3"/>
+  <rect x="424" y="40" width="8" height="18" fill="#C9962E"/>
+  <circle cx="428" cy="36" r="6" fill="#C9962E"/>
+  <!-- columnas de la torre -->
+  <g fill="#F6F1E7">
+    <rect x="390" y="170" width="12" height="62"/><rect x="414" y="170" width="12" height="62"/><rect x="430" y="170" width="12" height="62"/><rect x="454" y="170" width="12" height="62"/>
+  </g>
+  <rect x="402" y="170" width="12" height="62" fill="#163729" opacity="0.5"/>
+  <rect x="442" y="170" width="12" height="62" fill="#163729" opacity="0.5"/>
+  <!-- ventanas del cuerpo -->
+  <g fill="#1F4A3A" opacity="0.75">
+    <rect x="496" y="176" width="22" height="44" rx="11"/><rect x="534" y="176" width="22" height="44" rx="11"/><rect x="572" y="176" width="22" height="44" rx="11"/><rect x="610" y="176" width="22" height="44" rx="11"/><rect x="648" y="176" width="22" height="44" rx="11"/>
+    <rect x="496" y="254" width="22" height="34"/><rect x="534" y="254" width="22" height="34"/><rect x="572" y="254" width="22" height="34"/><rect x="610" y="254" width="22" height="34"/><rect x="648" y="254" width="22" height="34"/>
+    <rect x="400" y="254" width="22" height="34"/><rect x="436" y="254" width="22" height="34"/>
+  </g>
+  <rect x="414" y="300" width="30" height="50" rx="15" fill="#163729"/>
+  <!-- suelo -->
+  <rect x="0" y="350" width="800" height="100" fill="#163729"/>
+  <rect x="0" y="346" width="800" height="6" fill="#2C5C49"/>
+  <!-- libro de actas -->
+  <path d="M40 300 L150 286 L150 186 L40 200 Z" fill="#F6F1E7"/>
+  <path d="M150 286 L260 300 L260 200 L150 186 Z" fill="#E9DFC6"/>
+  <path d="M36 304 L150 290 L264 304 L264 310 L150 296 L36 310 Z" fill="#8A5A2B"/>
+  <g stroke="#D9C9A3" stroke-width="2">
+    <line x1="56" y1="232" x2="136" y2="222"/><line x1="56" y1="246" x2="136" y2="236"/><line x1="56" y1="260" x2="136" y2="250"/><line x1="56" y1="274" x2="120" y2="266"/>
+    <line x1="166" y1="222" x2="244" y2="232"/><line x1="166" y1="236" x2="244" y2="246"/><line x1="166" y1="250" x2="244" y2="260"/><line x1="166" y1="264" x2="224" y2="272"/>
+  </g>
+  <text x="95" y="216" text-anchor="middle" font-family="Georgia, 'Source Serif 4', serif" font-size="22" font-weight="700" fill="#1F4A3A" transform="rotate(-7 95 216)">1854</text>
+  <text x="205" y="214" text-anchor="middle" font-family="Georgia, 'Source Serif 4', serif" font-size="13" font-style="italic" fill="#8A5A2B" transform="rotate(7 205 214)">10 de julio</text>
+  <!-- pluma -->
+  <path d="M250 170 C 285 120, 320 100, 340 92 C 326 118, 296 150, 256 176 Z" fill="#E9DFC6"/>
+  <line x1="340" y1="92" x2="246" y2="186" stroke="#C9962E" stroke-width="3"/>
+  <!-- pizarra de cotizaciones -->
+  <rect x="40" y="40" width="210" height="120" rx="4" fill="#8A5A2B"/>
+  <rect x="50" y="50" width="190" height="100" fill="#163729"/>
+  <g font-family="Georgia, 'Source Serif 4', serif" font-size="14" fill="#F6F1E7" opacity="0.9">
+    <text x="62" y="76">102,50</text><text x="62" y="102">98,75</text><text x="62" y="128">110,00</text>
+  </g>
+  <g font-family="Georgia, 'Source Serif 4', serif" font-size="14" fill="#C9962E">
+    <text x="180" y="76">▲</text><text x="180" y="102">▼</text><text x="180" y="128">▲</text>
+  </g>
+  <!-- cinta dorada de años -->
+  <path d="M30 398 C 200 378, 600 418, 770 392" fill="none" stroke="#C9962E" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#C9962E"><circle cx="110" cy="390" r="7"/><circle cx="300" cy="394" r="7"/><circle cx="500" cy="400" r="7"/><circle cx="690" cy="397" r="7"/></g>
+  <g font-family="Georgia, 'Source Serif 4', serif" font-size="18" font-weight="700" fill="#F6F1E7" text-anchor="middle">
+    <text x="110" y="428">1810</text><text x="300" y="432">1854</text><text x="500" y="436">1916</text><text x="690" y="432">2017</text>
+  </g>
+</svg>

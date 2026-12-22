@@ -1,7 +1,7 @@
 {
   "proxima": {
-    "titulo": "La Bolsa de Comercio de Buenos Aires (1854)",
-    "publicado": "2026-12-22"
+    "titulo": "El crac de 1929 y la Gran Depresión",
+    "publicado": "2026-12-29"
   },
   "entradas": [
     {
@@ -206,6 +206,54 @@
       "imagen": "img/005-berkshire-hathaway.svg",
       "imagen_alt": "Ilustración de una vieja hilandería de ladrillo con chimenea y carreteles de hilo, unida por un hilo dorado a un tablero con los negocios que la reemplazaron: un paraguas de seguros, una locomotora, una caja de bombones y una casa.",
       "publicado": "2026-12-15"
+    },
+    {
+      "id": "bolsa-de-comercio-de-buenos-aires",
+      "numero": 6,
+      "titulo": "La Bolsa de Comercio de Buenos Aires (1854)",
+      "pais": "Argentina",
+      "anio": 1854,
+      "epoca": "1854 · hoy",
+      "categoria": "Argentina",
+      "serie": "Historia del mercado argentino",
+      "etiquetas": [
+        "Bolsa de Comercio de Buenos Aires",
+        "BCBA",
+        "Día del Comercio",
+        "Christophersen",
+        "BYMA",
+        "mercado de capitales"
+      ],
+      "resumen": [
+        "El 10 de julio de 1854 se fundó la Bolsa de Comercio de Buenos Aires. Hubo intentos anteriores: en 1810 comerciantes ingleses armaron una Sala de Comercio, en 1821 Bernardino Rivadavia impulsó una Bolsa Mercantil que no prosperó y en 1846 funcionó la sociedad «El Camoatí». Por esa fecha de fundación, cada 10 de julio se celebra en el país el Día del Comercio y del Comerciante.",
+        "La Bolsa creció junto con el país y se mudó varias veces: a comienzos de la década de 1880 ya tenía más de 2.000 socios. El 15 de diciembre de 1916 inauguró su sede actual, un palacio diseñado por el arquitecto Alejandro Christophersen en la manzana de 25 de Mayo, Sarmiento y Leandro N. Alem, construido en plena Primera Guerra Mundial. En 1977 sumó un edificio anexo, obra de Mario Roberto Álvarez.",
+        "Hoy es una asociación civil sin fines de lucro, supervisada por la Comisión Nacional de Valores, con un Tribunal de Arbitraje propio desde 1963. Las acciones y los bonos se negocian desde 2017 en BYMA (Bolsas y Mercados Argentinos), que tocó su campana inaugural el 23 de mayo de ese año en la propia Bolsa."
+      ],
+      "enlaces": [
+        {
+          "texto": "10 de julio de 1854: fundación de la Bolsa de Comercio de Buenos Aires (argentina.gob.ar)",
+          "url": "https://www.argentina.gob.ar/noticias/10-de-julio-de-1854-fundacion-de-la-bolsa-de-comercio-de-buenos-aires"
+        },
+        {
+          "texto": "La Bolsa de Comercio porteña, copia fiel de la Bourse marsellesa (Perfil)",
+          "url": "https://www.perfil.com/noticias/opinion/la-bolsa-de-comercio-portena-copia-fiel-de-la-bourse-marsellesa.phtml"
+        },
+        {
+          "texto": "Los 100 años del edificio de la Bolsa de Comercio (Ciudad de Buenos Aires)",
+          "url": "https://buenosaires.gob.ar/gcaba_historico/noticias/los-100-anos-del-edificio-de-la-bolsa-de-comercio-de-la-ciudad-de-buenos"
+        },
+        {
+          "texto": "Por qué se celebra el Día del Comercio y del Comerciante (La Nación)",
+          "url": "https://www.lanacion.com.ar/lifestyle/por-que-se-celebra-hoy-dia-del-nid2264947"
+        },
+        {
+          "texto": "Sonó la campana de BYMA, la nueva bolsa de valores argentina (BYMA)",
+          "url": "https://www.byma.com.ar/noticias/sono-la-campana-del-byma-la-nueva-bolsa-de-valores-argentina"
+        }
+      ],
+      "imagen": "img/006-bolsa-de-comercio-de-buenos-aires.svg",
+      "imagen_alt": "Ilustración de un palacio de piedra clara con cúpula dorada en la esquina, un libro de actas abierto con el año 1854 y una pluma, una pizarra de cotizaciones escrita con tiza y una cinta dorada con los años 1810, 1854, 1916 y 2017.",
+      "publicado": "2026-12-22"
     }
   ]
 }
