@@ -1,7 +1,11 @@
 {
- "asof": "2026-12-22T22:35:16-03:00",
+ "asof": "2026-12-23T05:57:27-03:00",
  "stale": false,
  "items": [
+  {"title":"El Gobierno confirmó nuevamente el pago del bono de $70.000 para jubilados y pensionados","link":"https://www.infobae.com/economia/2026/12/23/el-gobierno-confirmo-nuevamente-el-pago-del-bono-de-70000-para-jubilados-y-pensionados/","source":"Infobae","published":"2026-12-23T04:02:03-03:00","region":"ar","topic":"bcra"},
+  {"title":"El salario pretendido por los argentinos perdió la carrera contra la inflación: cuánto piden ganar según el sector","link":"https://www.infobae.com/economia/2026/12/23/el-salario-pretendido-por-los-argentinos-perdio-la-carrera-contra-la-inflacion-cuanto-piden-ganar-segun-el-sector/","source":"Infobae","published":"2026-12-23T02:49:17-03:00","region":"ar","topic":"general"},
+  {"title":"Riesgo país bajo presión: la Argentina resistió un día adverso para los mercados emergentes","link":"https://www.infobae.com/economia/2026/12/23/riesgo-pais-bajo-presion-la-argentina-resistio-un-dia-adverso-para-los-mercados-emergentes/","source":"Infobae","published":"2026-12-23T02:48:46-03:00","region":"ar","topic":"riesgo-pais"},
+  {"title":"Dólar hoy: a cuánto cotiza este miércoles 23 de diciembre","link":"https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-miercoles-23-diciembre-n6358916","source":"Ámbito","published":"2026-12-23T00:01:00-03:00","region":"ar","topic":"dolar"},
   {"title":"El nuevo sector estrella de Vaca Muerta: YPF presentó un proyecto multimillonario al RIGI","link":"https://www.cronista.com/economia-politica/vaca-muerta-ypf-presento-otro-proyecto-multimillonario-al-rigi/","source":"El Cronista","published":"2026-12-22T22:26:19-03:00","region":"ar","topic":"petroleo"},
   {"title":"Swaps, exportaciones e inversiones: cómo se prepara Milei para enfrentar el 2027","link":"https://www.iprofesional.com/economia/473124-swaps-exportaciones-e-inversiones-como-se-prepara-milei-para-un-2027-desafiante","source":"iProfesional","published":"2026-12-22T21:47:00-03:00","region":"ar","topic":"gob-ar"},
   {"title":"Milei anunció un “muro” de USD 120.000 millones para evitar turbulencias con el dólar en 2027: los seis pilares que lo componen","link":"https://www.infobae.com/economia/2026/12/23/milei-anuncio-un-muro-de-usd-120000-millones-para-evitar-turbulencias-con-el-dolar-en-2027-los-seis-pilares-que-lo-componen/","source":"Infobae","published":"2026-12-22T21:10:55-03:00","region":"ar","topic":"dolar"},
@@ -17,19 +21,15 @@
   {"title":"El riesgo país volvió a acercarse a los 800 puntos y las acciones argentinas extendieron su racha alcista","link":"https://www.infobae.com/economia/2026/12/22/el-riesgo-pais-volvio-a-acercarse-a-los-800-puntos-y-las-acciones-argentinas-extendieron-su-racha-alcista/","source":"Infobae","published":"2026-12-22T18:37:19-03:00","region":"ar","topic":"riesgo-pais"},
   {"title":"Caputo juega su partido para contener al dólar y garantizar un fin de año sin sobresaltos","link":"https://www.iprofesional.com/finanzas/473097-caputo-juega-su-partido-para-contener-al-dolar-y-cerrar-2026-sin-sobresaltos","source":"iProfesional","published":"2026-12-22T18:34:00-03:00","region":"ar","topic":"dolar"},
   {"title":"El riesgo país repuntó y se acercó a los 800 puntos, pero el Merval en dólares tocó máximos desde octubre","link":"https://www.ambito.com/finanzas/los-bonos-dolares-frenan-su-repunte-luego-que-el-riesgo-pais-perfore-los-800-puntos-n6358543","source":"Ámbito","published":"2026-12-22T18:29:00-03:00","region":"ar","topic":"riesgo-pais"},
-  {"title":"Nvidia se desplomó otro 5% y el sector tecnológico volvió a arrastrar a la baja a Wall Street","link":"https://www.infobae.com/economia/2026/12/22/nvidia-se-desploma-otro-5-y-el-sector-tecnologico-vuelve-a-arrastrar-a-la-baja-a-wall-street/","source":"Infobae","published":"2026-12-22T18:24:15-03:00","region":"us","topic":"wall-street"},
-  {"title":"La Bolsa argentina subió por cuarta rueda seguida pese a la tendencia negativa del exterior","link":"https://www.infobae.com/economia/2026/12/22/la-bolsa-argentina-sube-por-cuarta-rueda-seguida-pese-a-la-tendencia-negativa-del-exterior/","source":"Infobae","published":"2026-12-22T18:16:52-03:00","region":"ar","topic":"general"},
-  {"title":"Financiamiento pyme: las tasas quebraron una racha de cuatro meses de subas y volvieron al 27% anual","link":"https://www.ambito.com/finanzas/financiamiento-pyme-las-tasas-quebraron-una-racha-cuatro-meses-subas-y-volvieron-al-27-anual-n6358767","source":"Ámbito","published":"2026-12-22T18:16:00-03:00","region":"ar","topic":"bcra"},
-  {"title":"Sigue creciendo la cantidad de dólares que los argentinos guardan “debajo del colchón”","link":"https://www.lanacion.com.ar/economia/sigue-creciendo-la-cantidad-de-dolares-que-los-argentinos-guardan-en-bajo-el-colchon-nid22122026/","source":"La Nación","published":"2026-12-22T17:39:45-03:00","region":"ar","topic":"general"},
-  {"title":"Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 22 de diciembre","link":"https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid22122026/","source":"La Nación","published":"2026-12-22T17:31:32-03:00","region":"ar","topic":"dolar"}
+  {"title":"Sigue creciendo la cantidad de dólares que los argentinos guardan “debajo del colchón”","link":"https://www.lanacion.com.ar/economia/sigue-creciendo-la-cantidad-de-dolares-que-los-argentinos-guardan-en-bajo-el-colchon-nid22122026/","source":"La Nación","published":"2026-12-22T17:39:45-03:00","region":"ar","topic":"general"}
  ],
  "feeds": [
-  {"nombre":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/category/economia/","ok":true,"items":100,"relevantes":29},
+  {"nombre":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/category/economia/","ok":true,"items":100,"relevantes":27},
   {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/finanzas.xml","ok":true,"items":20,"relevantes":17},
   {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/economia.xml","ok":true,"items":20,"relevantes":8},
-  {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":100,"relevantes":11},
-  {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/finanzas","ok":true,"items":20,"relevantes":13},
+  {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":100,"relevantes":8},
+  {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/finanzas","ok":true,"items":20,"relevantes":11},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/economia","ok":true,"items":22,"relevantes":8},
-  {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":96,"relevantes":23}
+  {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":96,"relevantes":14}
  ]
 }
