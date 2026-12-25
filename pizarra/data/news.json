@@ -1,7 +1,8 @@
 {
- "asof": "2026-12-25T15:54:39-03:00",
+ "asof": "2026-12-25T17:46:28-03:00",
  "stale": false,
  "items": [
+  {"title":"Dólar hoy: a cuánto cerró este viernes 25 de diciembre","link":"https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-viernes-25-diciembre-n6359728","source":"Ámbito","published":"2026-12-25T16:24:29-03:00","region":"ar","topic":"dolar"},
   {"title":"Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 25 de diciembre","link":"https://www.lanacion.com.ar/economia/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid25122026/","source":"La Nación","published":"2026-12-25T15:46:36-03:00","region":"ar","topic":"dolar"},
   {"title":"Las acciones y los bonos consolidaron el rebote de diciembre y anotaron sus precios más altos en dos meses","link":"https://www.infobae.com/economia/2026/12/25/las-acciones-y-los-bonos-consolidaron-el-rebote-de-diciembre-y-anotaron-sus-precios-mas-altos-en-dos-meses/","source":"Infobae","published":"2026-12-25T14:18:51-03:00","region":"ar","topic":"merval"},
   {"title":"Plazo fijo en dólares: cuánto tengo que invertir antes de fin de año para ganar u$s 100 en enero 2027","link":"https://www.ambito.com/economia/plazo-fijo-dolares-cuanto-tengo-que-invertir-antes-fin-ano-ganar-us-100-enero-2027-n6358586","source":"Ámbito","published":"2026-12-25T14:00:00-03:00","region":"ar","topic":"bcra"},
@@ -19,17 +20,16 @@
   {"title":"Qué acciones argentinas recomiendan ChatGPT, Gemini y Claude para invertir $1 millón","link":"https://www.iprofesional.com/finanzas/471946-que-acciones-argentinas-que-eligen-chatgpt-gemini-y-claude-para-2027","source":"iProfesional","published":"2026-12-25T08:30:00-03:00","region":"ar","topic":"merval"},
   {"title":"Los dos bonos que pueden dejar fuertes ganancias por jugada de Caputo con la deuda","link":"https://www.iprofesional.com/finanzas/473094-los-dos-bonos-que-pueden-dejar-fuertes-ganancias-por-jugada-de-caputo","source":"iProfesional","published":"2026-12-25T08:30:00-03:00","region":"ar","topic":"bcra"},
   {"title":"Quiénes son los \"vigilantes de los bonos\" y por qué podrían desatar la próxima crisis en Wall Street","link":"https://www.ambito.com/finanzas/quienes-son-los-vigilantes-los-bonos-y-que-podrian-desatar-la-proxima-crisis-wall-street-n6357790","source":"Ámbito","published":"2026-12-25T08:00:00-03:00","region":"us","topic":"wall-street"},
-  {"title":"50 frases históricas de la economía argentina que marcaron época: de \"el que apuesta al dólar pierde\" a \"no hay plata\"","link":"https://www.ambito.com/economia/50-frases-historicas-la-argentina-que-marcaron-epoca-el-que-apuesta-al-dolar-pierde-no-hay-plata-n6356132","source":"Ámbito","published":"2026-12-25T08:00:00-03:00","region":"ar","topic":"dolar"},
   {"title":"Lluvia de dólares: a dónde van los u$s 136.000 millones del RIGI y los nuevos u$s 105.000 que esperan en puerta","link":"https://www.cronista.com/economia-politica/lluvia-de-dolares-a-donde-van-los-us-136000-millones-del-rigi-y-los-nuevos-us-105000-que-esperan-en-puerta/","source":"El Cronista","published":"2026-12-25T06:00:00-03:00","region":"ar","topic":"general"},
   {"title":"Acciones y bonos cierran un año para el olvido: ¿cuáles son las chances de recuperación en 2027?","link":"https://www.infobae.com/economia/2026/12/25/acciones-y-bonos-cierran-un-ano-para-el-olvido-cuales-son-las-chances-de-recuperacion-en-2027/","source":"Infobae","published":"2026-12-25T00:37:02-03:00","region":"ar","topic":"merval"}
  ],
  "feeds": [
   {"nombre":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/category/economia/","ok":true,"items":100,"relevantes":10},
-  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/finanzas.xml","ok":true,"items":20,"relevantes":8},
+  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/finanzas.xml","ok":true,"items":20,"relevantes":10},
   {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/economia.xml","ok":true,"items":20,"relevantes":7},
-  {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":36,"relevantes":5},
+  {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":34,"relevantes":5},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/finanzas","ok":true,"items":18,"relevantes":12},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/economia","ok":true,"items":22,"relevantes":4},
-  {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":45,"relevantes":8}
+  {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":39,"relevantes":8}
  ]
 }
