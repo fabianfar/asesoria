@@ -1,7 +1,8 @@
 {
- "asof": "2026-12-29T00:12:59-03:00",
+ "asof": "2026-12-29T00:54:56-03:00",
  "stale": false,
  "items": [
+  {"title":"Finanzas al día: novedades de bancos, inversiones y mercado de capitales","link":"https://www.ambito.com/economia/finanzas-al-dia-novedades-bancos-inversiones-y-mercado-capitales-n6335525","source":"Ámbito","published":"2026-12-29T00:42:00-03:00","region":"ar","topic":"general"},
   {"title":"El dólar blue desafió la baja del MEP y el CCL: saltó $15 y se alejó de los $1.700","link":"https://www.ambito.com/finanzas/el-dolar-blue-desafio-la-baja-del-mep-y-el-ccl-salto-15-y-se-alejo-los-1700-n6360436","source":"Ámbito","published":"2026-12-28T23:48:00-03:00","region":"ar","topic":"dolar"},
   {"title":"El dólar oficial cerró en máximos nominales, los financieros cedieron hasta 1% y la brecha perforó el 7%","link":"https://www.ambito.com/finanzas/el-dolar-abre-la-ultima-semana-del-ano-la-mira-puesta-los-vencimientos-enero-n6360110","source":"Ámbito","published":"2026-12-28T23:36:00-03:00","region":"ar","topic":"dolar"},
   {"title":"El BCRA no compró dólares por segunda rueda al hilo y las reservas anotaron la mayor baja en casi un mes","link":"https://www.ambito.com/finanzas/el-bcra-no-compro-dolares-segunda-rueda-al-hilo-y-las-reservas-anotaron-la-mayor-baja-casi-un-mes-n6360410","source":"Ámbito","published":"2026-12-28T23:23:00-03:00","region":"ar","topic":"bcra"},
@@ -20,16 +21,15 @@
   {"title":"Acciones argentinas caen pero la City no prevé graves sacudones por efecto Cuba","link":"https://www.iprofesional.com/finanzas/473537-que-pasara-con-acciones-argentinas-tras-la-caida-por-crisis-eeuu-cuba","source":"iProfesional","published":"2026-12-28T17:05:00-03:00","region":"ar","topic":"merval"},
   {"title":"Nuevo RIGI por casi u$s400 millones en obra clave para exportar petróleo de Vaca Muerta","link":"https://www.iprofesional.com/energia/473538-nuevo-rigi-por-casi-400-millones-dolares-en-obra-clave-para-exportar-petroleo-de-vaca-muerta","source":"iProfesional","published":"2026-12-28T16:40:00-03:00","region":"global","topic":"petroleo"},
   {"title":"La inflación de diciembre podría ser la más baja para ese mes en diez años","link":"https://www.lanacion.com.ar/economia/la-inflacion-de-diciembre-podria-ser-la-mas-baja-para-ese-mes-en-diez-anos-nid28122026/","source":"La Nación","published":"2026-12-28T16:30:56-03:00","region":"ar","topic":"general"},
-  {"title":"Bonos: qué hacer con los dólares que se cobran en enero y dónde recomiendan reinvertirlos","link":"https://www.iprofesional.com/finanzas/473531-bonos-que-hacer-con-dolares-que-se-cobran-en-enero-y-donde-reinvertirlos","source":"iProfesional","published":"2026-12-28T16:25:00-03:00","region":"ar","topic":"bcra"},
-  {"title":"Dólar blue hoy: a cuánto cerró este lunes 28 de diciembre","link":"https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-lunes-28-diciembre-n6360379","source":"Ámbito","published":"2026-12-28T16:18:28-03:00","region":"ar","topic":"dolar"}
+  {"title":"Bonos: qué hacer con los dólares que se cobran en enero y dónde recomiendan reinvertirlos","link":"https://www.iprofesional.com/finanzas/473531-bonos-que-hacer-con-dolares-que-se-cobran-en-enero-y-donde-reinvertirlos","source":"iProfesional","published":"2026-12-28T16:25:00-03:00","region":"ar","topic":"bcra"}
  ],
  "feeds": [
   {"nombre":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/category/economia/","ok":true,"items":100,"relevantes":9},
-  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/finanzas.xml","ok":true,"items":20,"relevantes":13},
+  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/finanzas.xml","ok":true,"items":20,"relevantes":14},
   {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/economia.xml","ok":true,"items":20,"relevantes":6},
   {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":66,"relevantes":9},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/finanzas","ok":true,"items":17,"relevantes":9},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/economia","ok":true,"items":22,"relevantes":9},
-  {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":50,"relevantes":9}
+  {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":47,"relevantes":9}
  ]
 }
