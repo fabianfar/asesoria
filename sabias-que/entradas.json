@@ -1,7 +1,7 @@
 {
   "proxima": {
-    "titulo": "El crac de 1929 y la Gran Depresión",
-    "publicado": "2026-12-29"
+    "titulo": "Franklin D. Roosevelt y la creación de la SEC (1934)",
+    "publicado": "2027-01-05"
   },
   "entradas": [
     {
@@ -254,6 +254,50 @@
       "imagen": "img/006-bolsa-de-comercio-de-buenos-aires.svg",
       "imagen_alt": "Ilustración de un palacio de piedra clara con cúpula dorada en la esquina, un libro de actas abierto con el año 1854 y una pluma, una pizarra de cotizaciones escrita con tiza y una cinta dorada con los años 1810, 1854, 1916 y 2017.",
       "publicado": "2026-12-22"
+    },
+    {
+      "id": "crac-de-1929",
+      "numero": 7,
+      "titulo": "El crac de 1929 y la Gran Depresión",
+      "pais": "Estados Unidos",
+      "anio": 1929,
+      "epoca": "1929 · 1954",
+      "categoria": "Crisis",
+      "serie": "El crac de 1929 y la SEC",
+      "etiquetas": [
+        "crac de 1929",
+        "Jueves Negro",
+        "Martes Negro",
+        "Gran Depresión",
+        "Dow Jones",
+        "compras a margen"
+      ],
+      "resumen": [
+        "En la década de 1920 Wall Street vivía una euforia. Era común comprar acciones «a margen», es decir, con crédito, poniendo a veces apenas el 10 % del valor. Después de tocar su pico en 1929, el mercado empezó a tambalear en octubre. El jueves 24, el «Jueves Negro», se negociaron 12.894.650 acciones, un récord: grandes bancos y casas de inversión compraron bloques de acciones para frenar la caída y lograron un alivio pasajero.",
+        "No alcanzó. El lunes 28 y el martes 29 de octubre el Dow Jones volvió a desplomarse, en torno del 12 % cada día. El «Martes Negro» se negociaron más de 16 millones de acciones, y los que habían comprado con plata prestada quedaron muy expuestos.",
+        "La caída siguió hasta 1932, cuando el Dow cerró en 41,22 puntos, su valor más bajo del siglo XX y un 89 % por debajo del máximo. Vinieron la Gran Depresión, una ola de quiebras bancarias y un desempleo que en 1933 rondó el 25 %. El índice recién volvió a su nivel previo al crac en noviembre de 1954, 25 años después."
+      ],
+      "enlaces": [
+        {
+          "texto": "1929 Stock Market Crash (History.com)",
+          "url": "https://www.history.com/articles/1929-stock-market-crash"
+        },
+        {
+          "texto": "Martes Negro (Economipedia)",
+          "url": "https://economipedia.com/historia/martes-negro.html"
+        },
+        {
+          "texto": "El Jueves Negro: el día en que empezó la Gran Depresión (El Español)",
+          "url": "https://www.elespanol.com/mundo/20211024/jueves-negro-gran-depresion-ii-guerra-mundial/621688203_0.amp.html"
+        },
+        {
+          "texto": "Enseñanzas de la caída del mercado bursátil de 1929 (AARP en español)",
+          "url": "https://www.aarp.org/espanol/dinero/presupuesto-y-ahorro/info-2019/ensenanzas-caida-mercado-bursatil-1929.html"
+        }
+      ],
+      "imagen": "img/007-crac-de-1929.svg",
+      "imagen_alt": "Ilustración de un teletipo bursátil antiguo bajo una campana de vidrio del que sale una cinta de papel con cotizaciones en baja, frente a columnas clásicas; a la derecha, una pizarra con una línea que cae en picada de 1929 a 1932 (−89 %) y un diario doblado con el titular «Pánico en Wall Street».",
+      "publicado": "2026-12-29"
     }
   ]
 }
