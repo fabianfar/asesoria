@@ -1,7 +1,11 @@
 {
- "asof": "2026-12-28T21:16:00-03:00",
+ "asof": "2026-12-28T23:56:08-03:00",
  "stale": false,
  "items": [
+  {"title":"El dólar oficial cerró en máximos nominales, los financieros cedieron hasta 1% y la brecha perforó el 7%","link":"https://www.ambito.com/finanzas/el-dolar-abre-la-ultima-semana-del-ano-la-mira-puesta-los-vencimientos-enero-n6360110","source":"Ámbito","published":"2026-12-28T23:36:00-03:00","region":"ar","topic":"dolar"},
+  {"title":"El BCRA no compró dólares por segunda rueda al hilo y las reservas anotaron la mayor baja en casi un mes","link":"https://www.ambito.com/finanzas/el-bcra-no-compro-dolares-segunda-rueda-al-hilo-y-las-reservas-anotaron-la-mayor-baja-casi-un-mes-n6360410","source":"Ámbito","published":"2026-12-28T23:28:31-03:00","region":"ar","topic":"bcra"},
+  {"title":"Wall Street cerró en rojo por un doble frente de tensión: el ataque a Cuba y la disputa tecnológica con China","link":"https://www.ambito.com/finanzas/el-ataque-eeuu-cuba-sacude-los-mercados-caen-los-futuros-wall-street-y-se-fortalece-el-dolar-n6360118","source":"Ámbito","published":"2026-12-28T23:16:00-03:00","region":"us","topic":"wall-street"},
+  {"title":"El MSCI Merval y los ADRs cayeron tras el ataque de EEUU a Cuba y el riesgo país rozó los 800 puntos","link":"https://www.ambito.com/finanzas/los-bonos-dolares-operan-tendencia-mixta-y-el-riesgo-pais-se-ubica-debajo-los-800-puntos-n6360242","source":"Ámbito","published":"2026-12-28T23:09:00-03:00","region":"us","topic":"riesgo-pais"},
   {"title":"Plazo fijo: cuál es la tasa de interés banco por banco este lunes 28 de diciembre","link":"https://www.lanacion.com.ar/economia/plazo-fijo-cual-es-la-tasa-de-interes-banco-por-banco-este-lunes-28-de-diciembre-nid28122026/","source":"La Nación","published":"2026-12-28T20:16:36-03:00","region":"ar","topic":"bcra"},
   {"title":"Caputo suma otros US$250 millones de un organismo regional para pagar la deuda","link":"https://www.lanacion.com.ar/economia/caputo-suma-otros-us250-millones-de-un-organismo-regional-para-pagar-la-deuda-nid28122026/","source":"La Nación","published":"2026-12-28T18:48:47-03:00","region":"ar","topic":"bcra"},
   {"title":"Los activos argentinos acompañaron la cautela externa: subió el riesgo país y cayeron las acciones","link":"https://www.infobae.com/economia/2026/12/28/los-activos-argentinos-acompanaron-la-cautela-externa-subio-el-riesgo-pais-y-cayeron-las-acciones/","source":"Infobae","published":"2026-12-28T18:45:20-03:00","region":"ar","topic":"riesgo-pais"},
@@ -17,18 +21,14 @@
   {"title":"La inflación de diciembre podría ser la más baja para ese mes en diez años","link":"https://www.lanacion.com.ar/economia/la-inflacion-de-diciembre-podria-ser-la-mas-baja-para-ese-mes-en-diez-anos-nid28122026/","source":"La Nación","published":"2026-12-28T16:30:56-03:00","region":"ar","topic":"general"},
   {"title":"Bonos: qué hacer con los dólares que se cobran en enero y dónde recomiendan reinvertirlos","link":"https://www.iprofesional.com/finanzas/473531-bonos-que-hacer-con-dolares-que-se-cobran-en-enero-y-donde-reinvertirlos","source":"iProfesional","published":"2026-12-28T16:25:00-03:00","region":"ar","topic":"bcra"},
   {"title":"Dólar blue hoy: a cuánto cerró este lunes 28 de diciembre","link":"https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-lunes-28-diciembre-n6360379","source":"Ámbito","published":"2026-12-28T16:18:28-03:00","region":"ar","topic":"dolar"},
-  {"title":"El dólar mayorista expandió la brecha con el techo de la banda y consolida un avance anual de $175","link":"https://www.ambito.com/finanzas/el-dolar-abre-la-ultima-semana-del-ano-la-mira-puesta-los-vencimientos-enero-n6360110","source":"Ámbito","published":"2026-12-28T16:09:00-03:00","region":"ar","topic":"dolar"},
-  {"title":"Allaria ya no recomienda la acción de Loma Negra tras su fuerte suba en el Merval","link":"https://www.iprofesional.com/finanzas/473145-por-que-allaria-ya-no-recomienda-comprar-la-accion-de-loma-negra","source":"iProfesional","published":"2026-12-28T16:07:00-03:00","region":"ar","topic":"merval"},
-  {"title":"Los bonos en dólares bajan y el riesgo país se acerca a los 800 puntos","link":"https://www.ambito.com/finanzas/los-bonos-dolares-operan-tendencia-mixta-y-el-riesgo-pais-se-ubica-debajo-los-800-puntos-n6360242","source":"Ámbito","published":"2026-12-28T15:49:00-03:00","region":"ar","topic":"riesgo-pais"},
-  {"title":"Tensión en Cuba: caída del PBI, sin combustible, sin dólares y con presión de Trump","link":"https://www.iprofesional.com/finanzas/473528-economia-cubana-crisis-feroz-afecta-caida-pbi-turismo-vida-diaria-diciembre-2026","source":"iProfesional","published":"2026-12-28T15:43:00-03:00","region":"us","topic":"gob-eeuu"},
-  {"title":"Caputo mira al cielo: las lluvias complican la cosecha y suman incertidumbre por los dólares","link":"https://www.cronista.com/economia-politica/caputo-mira-al-cielo-las-lluvias-complican-la-cosecha-y-suman-incertidumbre-por-los-dolares/","source":"El Cronista","published":"2026-12-28T15:34:21-03:00","region":"ar","topic":"bcra"}
+  {"title":"Allaria ya no recomienda la acción de Loma Negra tras su fuerte suba en el Merval","link":"https://www.iprofesional.com/finanzas/473145-por-que-allaria-ya-no-recomienda-comprar-la-accion-de-loma-negra","source":"iProfesional","published":"2026-12-28T16:07:00-03:00","region":"ar","topic":"merval"}
  ],
  "feeds": [
-  {"nombre":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/category/economia/","ok":true,"items":100,"relevantes":10},
-  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/finanzas.xml","ok":true,"items":20,"relevantes":11},
+  {"nombre":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/category/economia/","ok":true,"items":100,"relevantes":9},
+  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/finanzas.xml","ok":true,"items":20,"relevantes":12},
   {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/economia.xml","ok":true,"items":20,"relevantes":6},
-  {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":66,"relevantes":10},
-  {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/finanzas","ok":true,"items":17,"relevantes":11},
+  {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":66,"relevantes":9},
+  {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/finanzas","ok":true,"items":17,"relevantes":9},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/economia","ok":true,"items":22,"relevantes":9},
   {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":52,"relevantes":9}
  ]
