@@ -1,7 +1,8 @@
 {
- "asof": "2026-12-30T21:59:58-03:00",
+ "asof": "2026-12-30T22:19:01-03:00",
  "stale": false,
  "items": [
+  {"title":"La Fed advirtió sobre una nueva amenaza para la economía de EEUU que va más allá de la inflación","link":"https://www.ambito.com/economia/la-fed-publicara-los-detalles-su-ultima-reunion-y-el-mercado-busca-senales-el-futuro-las-tasas-n6360928","source":"Ámbito","published":"2026-12-30T22:13:00-03:00","region":"us","topic":"fed"},
   {"title":"Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este miércoles 30 de diciembre","link":"https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-miercoles-30-diciembre-n6360836","source":"Ámbito","published":"2026-12-30T21:55:00-03:00","region":"ar","topic":"dolar"},
   {"title":"Cedears: las 18 empresas que pagan dividendos en dólares en enero","link":"https://www.ambito.com/finanzas/cedears-las-18-empresas-que-pagan-dividendos-dolares-enero-n6361285","source":"Ámbito","published":"2026-12-30T21:15:00-03:00","region":"ar","topic":"general"},
   {"title":"Dólar en enero de 2027: la city ya le puso precio y advirtió sobre tres riesgos cambiarios","link":"https://www.ambito.com/finanzas/dolar-enero-2027-la-city-ya-le-puso-precio-y-advirtio-tres-riesgos-cambiarios-n6361103","source":"Ámbito","published":"2026-12-30T21:07:00-03:00","region":"ar","topic":"dolar"},
@@ -10,7 +11,6 @@
   {"title":"El riesgo país bajó casi 19% en diciembre y las acciones argentinas escalaron hasta 14% en Wall Street","link":"https://www.lanacion.com.ar/economia/el-riesgo-pais-bajo-casi-19-en-diciembre-y-las-acciones-argentinas-escalaron-hasta-14-en-wall-street-nid30122026/","source":"La Nación","published":"2026-12-30T19:42:42-03:00","region":"us","topic":"riesgo-pais"},
   {"title":"Wall Street profundizó sus pérdidas ante las señales de nuevas subas de tasas de la Fed y las dudas sobre la IA","link":"https://www.ambito.com/finanzas/los-futuros-wall-street-operan-volatilidad-y-la-espera-las-actas-la-reserva-federal-n6360869","source":"Ámbito","published":"2026-12-30T19:36:00-03:00","region":"us","topic":"fed"},
   {"title":"El BCRA compró u$s17.148 millones en 2026, la segunda mayor cifra en 23 años: ¿cuánto crecieron las reservas?","link":"https://www.ambito.com/finanzas/el-bcra-compro-us17148-millones-2026-la-segunda-mayor-cifra-23-anos-cuanto-crecieron-las-reservas-n6361206","source":"Ámbito","published":"2026-12-30T19:25:00-03:00","region":"ar","topic":"bcra"},
-  {"title":"Un 2026 bursátil para el olvido: el Merval se hundió 25% en dólares, los ADRs hasta 54% y el riesgo país saltó 40%","link":"https://www.ambito.com/finanzas/los-bonos-operan-estables-y-el-riesgo-pais-supera-los-800-puntos-la-ultima-rueda-del-ano-n6360918","source":"Ámbito","published":"2026-12-30T19:15:00-03:00","region":"ar","topic":"riesgo-pais"},
   {"title":"Ahorristas aceleraron compra de dólares, que batió récord desde elección legislativa 2025","link":"https://www.iprofesional.com/finanzas/473831-compra-dolares-salto-feroz-alerta-ahorristas-diciembre-2026","source":"iProfesional","published":"2026-12-30T19:08:00-03:00","region":"ar","topic":"general"},
   {"title":"El riesgo país subió 250 puntos en 2026 y los activos argentinos cerraron el año con caídas","link":"https://www.infobae.com/economia/2026/12/30/el-riesgo-pais-subio-250-puntos-en-2026-y-los-activos-argentinos-cerraron-el-ano-con-caidas/","source":"Infobae","published":"2026-12-30T18:56:34-03:00","region":"ar","topic":"riesgo-pais"},
   {"title":"El riesgo país trepó un 40%, mientras que el dólar subió por debajo de la inflación","link":"https://www.lanacion.com.ar/economia/el-riesgo-pais-trepo-un-40-mientras-que-el-dolar-subio-por-debajo-de-la-inflacion-nid30122026/","source":"La Nación","published":"2026-12-30T18:26:22-03:00","region":"ar","topic":"riesgo-pais"},
@@ -30,6 +30,6 @@
   {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":94,"relevantes":12},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/finanzas","ok":true,"items":20,"relevantes":13},
   {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/economia","ok":true,"items":22,"relevantes":6},
-  {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":88,"relevantes":21}
+  {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":89,"relevantes":21}
  ]
 }
