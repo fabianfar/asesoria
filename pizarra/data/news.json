@@ -1,7 +1,10 @@
 {
- "asof": "2026-12-31T22:22:08-03:00",
+ "asof": "2027-01-01T06:58:55-03:00",
  "stale": false,
  "items": [
+  {"title":"Las cinco claves económicas que monitoreará el mercado de cara a las elecciones presidenciales","link":"https://www.infobae.com/economia/2027/01/01/las-cinco-claves-economicas-que-monitoreara-el-mercado-de-cara-a-las-elecciones-presidenciales/","source":"Infobae","published":"2027-01-01T01:21:02-03:00","region":"ar","topic":"general"},
+  {"title":"Colectivos, tarifas, prepagas y alquileres: qué servicios aumentarán por encima de la inflación en enero","link":"https://www.infobae.com/economia/2027/01/01/colectivos-tarifas-prepagas-y-alquileres-que-servicios-aumentaran-por-encima-de-la-inflacion-en-enero/","source":"Infobae","published":"2027-01-01T01:20:08-03:00","region":"ar","topic":"general"},
+  {"title":"Petróleo, dólar y tasas: el cóctel que mantiene en tensión al mercado y que amenaza con golpear a la Argentina","link":"https://www.infobae.com/economia/2027/01/01/petroleo-dolar-y-tasas-el-coctel-que-mantiene-en-tension-al-mercado-y-que-amenaza-con-golpear-a-la-argentina/","source":"Infobae","published":"2027-01-01T01:19:08-03:00","region":"ar","topic":"dolar"},
   {"title":"Wall Street cerró en rojo tras repunte del petróleo y rendimientos de bonos en la última rueda del año","link":"https://www.ambito.com/finanzas/wall-street-retrocede-la-ultima-rueda-del-ano-la-disparada-del-petroleo-y-los-nuevos-aranceles-eeuu-n6361427","source":"Ámbito","published":"2026-12-31T19:03:00-03:00","region":"us","topic":"wall-street"},
   {"title":"Las acciones argentinas operaron con volatilidad en Wall Street y cerraron un año de bajas","link":"https://www.ambito.com/finanzas/las-acciones-argentinas-operan-volatilidad-wall-street-y-cierran-un-ano-bajas-n6361575","source":"Ámbito","published":"2026-12-31T18:55:00-03:00","region":"us","topic":"wall-street"},
   {"title":"La inflación de diciembre sería la más baja para este mes en los últimos diez años","link":"https://www.iprofesional.com/economia/473918-inflacion-diciembre-seria-la-mas-baja-para-este-mes-en-los-ultimos-diez-anos","source":"iProfesional","published":"2026-12-31T18:10:00-03:00","region":"ar","topic":"general"},
@@ -12,11 +15,8 @@
   {"title":"Bitcoin busca recuperar los u$s50.000 en la última jornada de un año para el olvido","link":"https://www.ambito.com/finanzas/bitcoin-busca-recuperar-los-us50000-la-ultima-jornada-un-ano-el-olvido-n6361545","source":"Ámbito","published":"2026-12-31T15:52:00-03:00","region":"global","topic":"general"},
   {"title":"Uno por uno, el ranking de los 10 autos 0km más vendidos de 2026 en el mercado argentino","link":"https://www.infobae.com/economia/2026/12/31/uno-por-uno-el-ranking-de-los-10-autos-0km-mas-vendidos-de-2026-en-el-mercado-argentino/","source":"Infobae","published":"2026-12-31T15:29:45-03:00","region":"ar","topic":"general"},
   {"title":"Inflación 2026: qué pasó con los precios en diciembre, cómo cerró el año y el factor que puede complicar la baja","link":"https://www.infobae.com/economia/2026/12/31/inflacion-2026-que-paso-con-los-precios-en-diciembre-como-cerro-el-ano-y-el-factor-que-puede-complicar-la-baja/","source":"Infobae","published":"2026-12-31T14:37:08-03:00","region":"ar","topic":"general"},
-  {"title":"Cavallo reapareció tras su duro cruce con Milei y lanzó una advertencia al Gobierno: crédito, cepo y el desafío para 2027","link":"https://www.infobae.com/economia/2026/12/31/cavallo-reaparecio-tras-su-duro-cruce-con-milei-y-lanzo-una-advertencia-al-gobierno-credito-cepo-y-el-desafio-para-2027/","source":"Infobae","published":"2026-12-31T13:32:43-03:00","region":"ar","topic":"dolar"},
   {"title":"El dólar se apreció a nivel global y cierra su mejor año desde 2015","link":"https://www.ambito.com/finanzas/el-dolar-se-aprecio-nivel-global-y-cierra-su-mejor-ano-2015-n6361491","source":"Ámbito","published":"2026-12-31T13:30:00-03:00","region":"global","topic":"dolar"},
   {"title":"Inflación de diciembre: estiman que el IPC rondaría el 1,5%, el menor registro para ese mes en una década","link":"https://www.ambito.com/economia/inflacion-diciembre-estiman-que-el-ipc-rondaria-el-15-el-menor-registro-ese-mes-una-decada-n6361254","source":"Ámbito","published":"2026-12-31T12:40:00-03:00","region":"ar","topic":"general"},
-  {"title":"El Banco Central aceleró la compra de dólares en 2026 y logró su segundo mejor registro en 23 años","link":"https://www.infobae.com/economia/2026/12/31/el-banco-central-acelero-la-compra-de-dolares-en-2026-y-logro-su-segundo-mejor-registro-en-23-anos/","source":"Infobae","published":"2026-12-31T12:22:07-03:00","region":"ar","topic":"bcra"},
-  {"title":"La venta de autos eléctricos creció más de un 500% en 2026: cómo le fue a Tesla en su primer mes en el mercado","link":"https://www.infobae.com/economia/2026/12/31/la-venta-de-autos-electricos-crecio-mas-de-un-500-en-2026-como-le-fue-a-tesla-en-su-primer-mes-en-el-mercado/","source":"Infobae","published":"2026-12-31T11:40:46-03:00","region":"ar","topic":"general"},
   {"title":"Confirmado por ANSES: qué pasará con el bono para jubilados y pensionados en enero 2027","link":"https://www.cronista.com/economia-politica/confirmado-por-anses-que-pasara-con-el-bono-para-jubilados-y-pensionados-en-enero-2027/","source":"El Cronista","published":"2026-12-31T11:28:00-03:00","region":"ar","topic":"bcra"},
   {"title":"US$30.011 millones: pese a un diciembre histórico para la exportación, las cerealeras cerraron 2026 con un 4% menos de ingreso de dólares","link":"https://www.lanacion.com.ar/economia/campo/us30011-millones-pese-a-un-diciembre-historico-para-la-exportacion-las-cerealeras-cerraron-2026-con-nid31122026/","source":"La Nación","published":"2026-12-31T11:06:56-03:00","region":"ar","topic":"general"},
   {"title":"El oro se encamina a registrar su peor año desde 2013","link":"https://www.iprofesional.com/finanzas/473873-el-oro-se-encamina-a-registrar-su-peor-ano-desde-2013","source":"iProfesional","published":"2026-12-31T10:41:00-03:00","region":"global","topic":"general"},
@@ -24,12 +24,12 @@
   {"title":"Carne: la caída en la disponibilidad de ganado podría limitar el crecimiento de las exportaciones","link":"https://www.lanacion.com.ar/economia/campo/carne-la-disponibilidad-de-ganado-podria-limitar-el-crecimiento-de-las-exportaciones-nid31122026/","source":"La Nación","published":"2026-12-31T07:00:00-03:00","region":"ar","topic":"general"}
  ],
  "feeds": [
-  {"nombre":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/category/economia/","ok":true,"items":100,"relevantes":18},
-  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/finanzas.xml","ok":true,"items":20,"relevantes":16},
-  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/economia.xml","ok":true,"items":20,"relevantes":10},
-  {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":68,"relevantes":9},
-  {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/finanzas","ok":true,"items":18,"relevantes":11},
-  {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/economia","ok":true,"items":22,"relevantes":7},
-  {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":76,"relevantes":16}
+  {"nombre":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/category/economia/","ok":true,"items":100,"relevantes":15},
+  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/finanzas.xml","ok":true,"items":20,"relevantes":15},
+  {"nombre":"Ámbito","url":"https://www.ambito.com/rss/pages/economia.xml","ok":true,"items":20,"relevantes":6},
+  {"nombre":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","ok":true,"items":65,"relevantes":2},
+  {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/finanzas","ok":true,"items":17,"relevantes":3},
+  {"nombre":"iProfesional","url":"https://www.iprofesional.com/rss/economia","ok":true,"items":22,"relevantes":3},
+  {"nombre":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml","ok":true,"items":77,"relevantes":5}
  ]
 }
