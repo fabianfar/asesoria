@@ -125,9 +125,14 @@ function sabiasEstado(p) {
 
 // ---------- La semana en números (estado 1080x1920 o lámina 1080x1350 para X) ----------
 function numeros(p, vertical) {
-  const flecha = (v) => (/^\s*[-−▼]/.test(v) ? ['▼', '#A8492A'] : /^\s*[+▲]/.test(v) ? ['▲', '#2E7D4F'] : ['', 'var(--gris)']);
+  // Colores: verde = mejora, rojo (tierra) = empeora. En el riesgo país subir es malo,
+  // así que va al revés (sube en rojo, baja en verde). Se detecta por el nombre de la
+  // tarjeta; `invertir: true/false` lo fuerza en cualquier tarjeta.
+  const VERDE = '#2E7D4F', ROJO = '#A8492A';
+  const invertida = (t) => (typeof t.invertir === 'boolean' ? t.invertir : /riesgo\s*pa[ií]s/i.test(t.nombre || ''));
+  const flecha = (v, inv) => (/^\s*[-−▼]/.test(v) ? ['▼', inv ? VERDE : ROJO] : /^\s*[+▲]/.test(v) ? ['▲', inv ? ROJO : VERDE] : ['', 'var(--gris)']);
   const tarjeta = (t) => {
-    const [f, col] = flecha(t.variacion || '');
+    const [f, col] = flecha(t.variacion || '', invertida(t));
     const v = String(t.variacion || '').replace(/^\s*[-−+▲▼]\s*/, '');
     return `<div style="background:#fff;border-radius:26px;padding:${vertical ? '22px 32px' : '20px 30px'};border:1px solid var(--linea)">
   <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px"><p style="font-size:27px;font-weight:600;color:var(--gris)">${esc(t.nombre)}</p>
